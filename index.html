@@ -1,0 +1,2746 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHINE FRAGANCIAS — Catálogo Oficial 2026</title>
+  <link rel="icon" type="image/png" href="assets/logo-shine-mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    :root {
+      --bg-base: #f2f8fc;
+      --bg-surface: #ffffff;
+      --bg-card: #ffffff;
+      --bg-elevated: #edf6fc;
+      --border-subtle: rgba(75, 150, 207, 0.18);
+      --border-brand: rgba(87, 185, 234, 0.55);
+      --text-main: #0f2537;
+      --text-muted: #4f6d82;
+      --text-dim: #7996aa;
+      --brand: #4b96cf;
+      --brand-sky: #57b9ea;
+      --brand-ice: #cfebf8;
+      --brand-teal: #1d7080;
+      --brand-deep: #154360;
+      --brand-soft: rgba(87, 185, 234, 0.14);
+      --accent-m: #1d6fb8;
+      --accent-m-bg: #e8f3fd;
+      --accent-f: #c63978;
+      --accent-f-bg: #fcebf3;
+      --accent-x: #1d7080;
+      --accent-x-bg: #e5f5f8;
+      --success: #16a34a;
+      --shadow-card: 0 6px 24px rgba(15, 37, 55, 0.06);
+      --shadow-hover: 0 18px 38px rgba(75, 150, 207, 0.18);
+      --radius-card: 18px;
+      --radius-pill: 999px;
+      --transition: all 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-base);
+      background-image:
+        radial-gradient(ellipse 90% 420px at 50% -60px, rgba(207, 235, 248, 0.85), transparent 72%),
+        linear-gradient(180deg, #f7fbfe 0%, #eff6fb 100%);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.5;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .font-display {
+      font-family: 'Montserrat', 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .site-header {
+      position: relative;
+      z-index: 40;
+      background: linear-gradient(180deg, #ffffff 0%, rgba(244, 250, 254, 0.94) 100%);
+      border-bottom: 1px solid var(--border-subtle);
+      box-shadow: 0 4px 24px rgba(75, 150, 207, 0.07);
+    }
+
+    .header-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 20px 20px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-top {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .brand-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 8px;
+    }
+
+    .brand-logo-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .brand-logo-img {
+      height: 126px;
+      width: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 8px 18px rgba(87, 185, 234, 0.22));
+      transition: transform 0.3s ease;
+    }
+
+    .brand-logo-img:hover {
+      transform: scale(1.03);
+    }
+
+    .brand-eyebrow {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--brand-teal);
+      font-weight: 600;
+    }
+
+    .brand-handle {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      color: var(--brand-teal);
+      background: linear-gradient(135deg, rgba(207, 235, 248, 0.55), rgba(237, 246, 252, 0.85));
+      border: 1px solid rgba(75, 150, 207, 0.25);
+      padding: 5px 15px;
+      border-radius: var(--radius-pill);
+      letter-spacing: 0.08em;
+      font-weight: 500;
+    }
+
+    .btn-ghost {
+      background: var(--bg-surface);
+      color: var(--text-main);
+      border: 1px solid var(--border-subtle);
+      padding: 9px 14px;
+      border-radius: var(--radius-pill);
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: var(--transition);
+      text-decoration: none;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--brand-sky);
+      color: var(--brand-teal);
+      background: var(--bg-elevated);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #57b9ea 0%, #3e87c4 100%);
+      color: #ffffff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      box-shadow: 0 6px 18px rgba(75, 150, 207, 0.28);
+      transition: var(--transition);
+    }
+
+    .btn-gold:hover {
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 24px rgba(75, 150, 207, 0.36);
+    }
+
+    .controls-panel {
+      max-width: 1360px;
+      margin: 22px auto 0;
+      padding: 0 20px;
+    }
+
+    .search-row {
+      display: grid;
+      grid-template-columns: 1fr auto auto;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .search-box {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-box i {
+      position: absolute;
+      left: 16px;
+      color: var(--brand);
+      font-size: 0.9rem;
+    }
+
+    .search-input,
+    .filter-select {
+      width: 100%;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 0.88rem;
+      border-radius: var(--radius-pill);
+      outline: none;
+      box-shadow: 0 2px 10px rgba(15, 37, 55, 0.03);
+      transition: var(--transition);
+    }
+
+    .search-input::placeholder {
+      color: var(--text-dim);
+    }
+
+    .search-input {
+      padding: 12px 42px 12px 42px;
+    }
+
+    .search-input:focus,
+    .filter-select:focus {
+      border-color: var(--brand-sky);
+      box-shadow: 0 0 0 3px rgba(87, 185, 234, 0.2);
+    }
+
+    .clear-search-btn {
+      position: absolute;
+      right: 12px;
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      padding: 6px;
+      display: none;
+    }
+
+    .clear-search-btn.visible {
+      display: block;
+    }
+
+    .filter-select {
+      padding: 12px 18px;
+      cursor: pointer;
+      min-width: 185px;
+    }
+
+    .pills-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      align-items: center;
+    }
+
+    .pills-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--brand-teal);
+      margin-right: 4px;
+      font-weight: 700;
+    }
+
+    .pill-btn {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-muted);
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .pill-btn:hover {
+      color: var(--brand-deep);
+      border-color: var(--brand-sky);
+      background: #f5fbff;
+    }
+
+    .pill-btn.active {
+      background: linear-gradient(135deg, #57b9ea 0%, #4b96cf 100%);
+      border-color: transparent;
+      color: #ffffff;
+      font-weight: 600;
+      box-shadow: 0 4px 12px rgba(75, 150, 207, 0.28);
+    }
+
+    .stats-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 0;
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .stats-bar strong {
+      color: var(--brand-deep);
+    }
+
+    .catalog-main {
+      max-width: 1360px;
+      margin: 24px auto 96px;
+      padding: 0 20px;
+    }
+
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 18px;
+    }
+
+    .perfume-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-card);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .perfume-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-brand);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .photo-stage {
+      position: relative;
+      background: #ffffff;
+      aspect-ratio: 1 / 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      cursor: pointer;
+      padding: 16px;
+      border-bottom: 1px solid rgba(75, 150, 207, 0.11);
+    }
+
+    .photo-stage img {
+      max-width: 90%;
+      max-height: 90%;
+      object-fit: contain;
+      transition: transform 0.35s ease;
+    }
+
+    .perfume-card:hover .photo-stage img {
+      transform: scale(1.05);
+    }
+
+    .photo-status {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: var(--text-muted);
+      text-align: center;
+      padding: 12px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+
+    .photo-status .spinner {
+      width: 24px;
+      height: 24px;
+      border: 2.5px solid rgba(75, 150, 207, 0.2);
+      border-top-color: var(--brand);
+      border-radius: 50%;
+      animation: spin 0.85s linear infinite;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .gender-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      border: 1px solid transparent;
+      z-index: 2;
+      backdrop-filter: blur(8px);
+    }
+
+    .gender-M {
+      color: var(--accent-m);
+      background: var(--accent-m-bg);
+      border-color: rgba(29, 111, 184, 0.2);
+    }
+
+    .gender-F {
+      color: var(--accent-f);
+      background: var(--accent-f-bg);
+      border-color: rgba(198, 57, 120, 0.2);
+    }
+
+    .gender-X,
+    .gender-MF {
+      color: var(--accent-x);
+      background: var(--accent-x-bg);
+      border-color: rgba(29, 112, 128, 0.22);
+    }
+
+    .edit-photo-btn {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(242, 248, 252, 0.92);
+      color: var(--brand-teal);
+      border: 1px solid rgba(75, 150, 207, 0.28);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.76rem;
+      z-index: 3;
+      transition: var(--transition);
+    }
+
+    .edit-photo-btn:hover {
+      background: linear-gradient(135deg, #57b9ea, #4b96cf);
+      color: #ffffff;
+      border-color: transparent;
+    }
+
+    .card-body {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex: 1;
+      background: #ffffff;
+    }
+
+    .card-house {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--brand-teal);
+      font-weight: 700;
+    }
+
+    .card-name {
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--text-main);
+      cursor: pointer;
+      line-height: 1.3;
+    }
+
+    .card-name:hover {
+      color: var(--brand);
+    }
+
+    .card-family {
+      font-size: 0.7rem;
+      color: var(--brand-deep);
+      background: var(--bg-elevated);
+      border: 1px solid rgba(75, 150, 207, 0.2);
+      padding: 4px 10px;
+      border-radius: 8px;
+      align-self: flex-start;
+      font-weight: 600;
+    }
+
+    .card-notes {
+      background: #f6fbff;
+      border: 1px solid rgba(87, 185, 234, 0.2);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-top: 2px;
+    }
+
+    .note-row {
+      font-size: 0.71rem;
+      color: var(--text-muted);
+      line-height: 1.38;
+    }
+
+    .note-label {
+      color: var(--brand);
+      font-weight: 700;
+      margin-right: 4px;
+    }
+
+    .detail-notes-panel {
+      background: #f5fbff;
+      border: 1px solid rgba(87, 185, 234, 0.28);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .detail-notes-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--brand-teal);
+      font-weight: 700;
+    }
+
+    .detail-note-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .detail-note-heading {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .detail-note-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .detail-note-chip {
+      font-size: 0.73rem;
+      color: var(--brand-deep);
+      background: #ffffff;
+      border: 1px solid rgba(75, 150, 207, 0.24);
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      font-weight: 500;
+    }
+
+    .card-actions {
+      margin-top: auto;
+      padding-top: 8px;
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn-card-select {
+      flex: 1;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 1px solid rgba(75, 150, 207, 0.26);
+      background: var(--bg-elevated);
+      color: var(--brand-deep);
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: var(--transition);
+    }
+
+    .btn-card-select:hover {
+      border-color: var(--brand-sky);
+      background: linear-gradient(135deg, #57b9ea, #4b96cf);
+      color: #ffffff;
+    }
+
+    .btn-card-select.selected {
+      background: rgba(22, 163, 74, 0.11);
+      border-color: rgba(22, 163, 74, 0.45);
+      color: #15803d;
+    }
+
+    .btn-card-wa {
+      width: 36px;
+      border-radius: 10px;
+      border: 1px solid rgba(22, 163, 74, 0.3);
+      background: rgba(22, 163, 74, 0.09);
+      color: #15803d;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.94rem;
+      transition: var(--transition);
+    }
+
+    .btn-card-wa:hover {
+      background: #16a34a;
+      color: #ffffff;
+      border-color: #16a34a;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 64px 20px;
+      color: var(--text-muted);
+      background: var(--bg-surface);
+      border: 1px dashed rgba(75, 150, 207, 0.35);
+      border-radius: var(--radius-card);
+    }
+
+    .floating-cart {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 45;
+      background: linear-gradient(135deg, #174967 0%, #1d7080 100%);
+      color: #ffffff;
+      border: 1px solid rgba(207, 235, 248, 0.4);
+      border-radius: var(--radius-pill);
+      padding: 10px 18px;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      box-shadow: 0 12px 30px rgba(21, 67, 96, 0.3);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .floating-cart:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 34px rgba(21, 67, 96, 0.38);
+    }
+
+    .floating-cart-mark {
+      width: 22px;
+      height: 22px;
+      object-fit: contain;
+      filter: brightness(1.15);
+    }
+
+    .cart-count-badge {
+      background: #57b9ea;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.78rem;
+      min-width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 6px;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 37, 55, 0.48);
+      backdrop-filter: blur(8px);
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-brand);
+      border-radius: 22px;
+      width: 100%;
+      max-width: 560px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 24px;
+      position: relative;
+      box-shadow: 0 24px 60px rgba(15, 37, 55, 0.22);
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .modal-close {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      color: var(--brand-deep);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+    }
+
+    .modal-close:hover {
+      background: var(--brand-ice);
+      color: var(--brand-deep);
+    }
+
+    .modal-photo-preview {
+      background: #ffffff;
+      border: 1px solid rgba(75, 150, 207, 0.16);
+      border-radius: 16px;
+      height: 240px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+
+    .modal-photo-preview img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .form-field label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .form-field input {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-main);
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      outline: none;
+    }
+
+    .form-field input:focus {
+      border-color: var(--brand-sky);
+      background: #ffffff;
+    }
+
+    .selected-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 14px 0 18px;
+    }
+
+    .selected-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bg-elevated);
+      border: 1px solid rgba(75, 150, 207, 0.16);
+      padding: 10px 12px;
+      border-radius: 12px;
+      font-size: 0.84rem;
+      gap: 10px;
+    }
+
+    .remove-item-btn {
+      background: transparent;
+      border: none;
+      color: #dc2626;
+      cursor: pointer;
+      padding: 4px 8px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 80px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--brand-deep);
+      color: #ffffff;
+      border: 1px solid rgba(87, 185, 234, 0.5);
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      font-size: 0.82rem;
+      font-weight: 500;
+      box-shadow: 0 12px 28px rgba(15, 37, 55, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition);
+      z-index: 80;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .photo-verified-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: rgba(22, 163, 74, 0.1);
+      border: 1px solid rgba(22, 163, 74, 0.3);
+      color: #15803d;
+    }
+
+    .photo-check-box {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .photo-check-thumb {
+      width: 64px;
+      height: 64px;
+      border-radius: 10px;
+      background: #ffffff;
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+      padding: 4px;
+    }
+
+    .photo-check-thumb img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .photo-check-info {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    .photo-check-info strong {
+      display: block;
+      color: var(--text-main);
+      margin-bottom: 2px;
+    }
+
+    .photo-check-info.ok strong {
+      color: #15803d;
+    }
+
+    .photo-check-info.warn strong {
+      color: #b45309;
+    }
+
+    @media (max-width: 767px) {
+      .brand-logo-img {
+        height: 102px;
+      }
+
+      .search-row {
+        grid-template-columns: 1fr;
+      }
+
+      .catalog-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-top">
+        <div class="brand-center">
+          <div class="brand-logo-wrap">
+            <img src="assets/logo-shine.png" alt="SHINE Fragancias" class="brand-logo-img" />
+          </div>
+          <div class="brand-eyebrow">Colección Exclusiva</div>
+          <div class="brand-handle">
+            <i class="fa-solid fa-gem" style="font-size:0.7rem; color:var(--brand-sky);"></i>
+            @shinefragancias · Catálogo Oficial 2026
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="controls-panel">
+    <div class="search-row">
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input id="searchInput" class="search-input" type="text"
+          placeholder="Buscar por perfume, casa, notas (ej. Vainilla, Oud, Bergamota) o género..."
+          autocomplete="off" />
+        <button id="clearSearchBtn" class="clear-search-btn" type="button" onclick="clearSearch()"
+          title="Limpiar búsqueda">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <select id="houseSelect" class="filter-select" aria-label="Filtrar por casa perfumera">
+        <option value="ALL">Todas las casas</option>
+      </select>
+
+      <select id="sortSelect" class="filter-select" aria-label="Ordenar catálogo">
+        <option value="default">Orden original</option>
+        <option value="name-asc">Nombre (A - Z)</option>
+        <option value="house-asc">Casa perfumera (A - Z)</option>
+      </select>
+    </div>
+
+    <div class="pills-group" id="genderPills">
+      <span class="pills-label">Género:</span>
+      <button class="pill-btn active" data-gender="ALL" onclick="setGender('ALL', this)">Todos</button>
+      <button class="pill-btn" data-gender="M" onclick="setGender('M', this)">Masculino</button>
+      <button class="pill-btn" data-gender="F" onclick="setGender('F', this)">Femenino</button>
+      <button class="pill-btn" data-gender="X" onclick="setGender('X', this)">Unisex</button>
+    </div>
+
+    <div class="pills-group" id="familyPills">
+      <span class="pills-label">Familia:</span>
+      <button class="pill-btn active" data-family="ALL" onclick="setFamily('ALL', this)">Todas</button>
+      <button class="pill-btn" data-family="AMADERADO" onclick="setFamily('AMADERADO', this)">Amaderado</button>
+      <button class="pill-btn" data-family="FRUTAL" onclick="setFamily('FRUTAL', this)">Frutal</button>
+      <button class="pill-btn" data-family="CITRICO" onclick="setFamily('CITRICO', this)">Cítrico</button>
+      <button class="pill-btn" data-family="FLORAL" onclick="setFamily('FLORAL', this)">Floral</button>
+      <button class="pill-btn" data-family="ORIENTAL" onclick="setFamily('ORIENTAL', this)">Oriental</button>
+      <button class="pill-btn" data-family="GOURMAND" onclick="setFamily('GOURMAND', this)">Gourmand / Dulce</button>
+      <button class="pill-btn" data-family="ACUATICA" onclick="setFamily('ACUATICA', this)">Acuática / Fresca</button>
+      <button class="pill-btn" data-family="AROMATICA" onclick="setFamily('AROMATICA', this)">Aromática /
+        Especiada</button>
+    </div>
+
+    <div class="stats-bar">
+      <div>Mostrando <strong id="visibleCount">0</strong> de <strong id="totalCount">0</strong> fragancias</div>
+    </div>
+  </section>
+
+  <main class="catalog-main">
+    <div id="catalogGrid" class="catalog-grid"></div>
+    <div id="emptyState" class="empty-state" style="display:none;">
+      <p style="font-size:1rem; margin-bottom:12px;">No se encontraron fragancias con esos filtros.</p>
+      <button class="btn-gold" type="button" onclick="resetAllFilters()">Restablecer filtros</button>
+    </div>
+  </main>
+
+  <div class="floating-cart" onclick="openCartModal()">
+    <img src="assets/logo-shine-mark.png" alt="Shine" class="floating-cart-mark" />
+    <span style="font-size:0.84rem; font-weight:600;">Mi Selección</span>
+    <span id="cartCountBadge" class="cart-count-badge">0</span>
+  </div>
+
+  <div id="detailModal" class="modal-backdrop" onclick="backdropClose(event, 'detailModal')">
+    <div class="modal-box">
+      <div class="modal-header">
+        <div>
+          <div id="detailHouse" class="card-house"></div>
+          <h2 id="detailName" style="font-size:1.2rem; margin-top:2px;"></h2>
+        </div>
+        <button class="modal-close" type="button" onclick="closeModal('detailModal')">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modal-photo-preview" id="detailPhotoWrap"></div>
+      <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px;">
+        <span id="detailGender" class="card-family"></span>
+        <span id="detailFamily" class="card-family"></span>
+      </div>
+      <div id="detailNotesWrap" class="detail-notes-panel" style="display:none;"></div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <button id="detailSelectBtn" class="btn-ghost" type="button" style="flex:1; justify-content:center;"></button>
+        <button id="detailWaBtn" class="btn-gold" type="button" style="flex:1; justify-content:center;">
+          <i class="fa-brands fa-whatsapp"></i> Consultar por WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="photoModal" class="modal-backdrop" onclick="backdropClose(event, 'photoModal')">
+    <div class="modal-box">
+      <div class="modal-header">
+        <div>
+          <div class="card-house">Asignar Imagen Real del Frasco</div>
+          <h3 id="photoModalTitle" style="font-size:1.05rem; margin-top:2px;"></h3>
+        </div>
+        <button class="modal-close" type="button" onclick="closeModal('photoModal')">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="form-field">
+        <label for="photoUrlInput">URL directa de la imagen en fondo blanco (JPG, PNG, WEBP)</label>
+        <input id="photoUrlInput" type="url" placeholder="https://ejemplo.com/botella-perfume.jpg"
+          oninput="previewAndCheckModalPhoto()" />
+      </div>
+      <div id="photoCheckBox" class="photo-check-box" style="display:none;">
+        <div class="photo-check-thumb" id="photoCheckThumb"></div>
+        <div class="photo-check-info" id="photoCheckInfo"></div>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:18px;">
+        <a id="googleImagesSearchLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-ghost">
+          <i class="fa-brands fa-google"></i> Buscar en Google (Fondo Blanco)
+        </a>
+        <button class="btn-ghost" type="button" onclick="clearSingleCustomPhoto()">
+          <i class="fa-solid fa-wand-magic-sparkles"></i> Buscar automáticamente
+        </button>
+      </div>
+      <div style="display:flex; justify-content:flex-end; gap:10px;">
+        <button class="btn-ghost" type="button" onclick="closeModal('photoModal')">Cancelar</button>
+        <button class="btn-gold" type="button" onclick="saveSingleCustomPhoto()">Guardar Imagen</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="searchConfigModal" class="modal-backdrop" onclick="backdropClose(event, 'searchConfigModal')">
+    <div class="modal-box">
+      <div class="modal-header">
+        <div>
+          <div class="card-house">Buscador Automático en Fondo Blanco</div>
+          <h3 style="font-size:1.05rem; margin-top:2px;">Google Custom Search API (Opcional)</h3>
+        </div>
+        <button class="modal-close" type="button" onclick="closeModal('searchConfigModal')">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <p style="font-size:0.8rem; color:var(--text-muted); margin-bottom:14px; line-height:1.5;">
+        Sin API, el catálogo busca automáticamente en <strong>OpenBeautyFacts</strong>, <strong>Wikimedia Commons</strong> y <strong>Wikipedia</strong> verificando coincidencia exacta de marca/perfume y fondo blanco en cada imagen.
+        Para cubrir también perfumes árabes y nicho, puedes agregar tu clave gratuita de <strong>Google Custom Search</strong> (se guarda solo en tu navegador).
+      </p>
+      <div class="form-field">
+        <label for="googleApiKeyInput">Google API Key</label>
+        <input id="googleApiKeyInput" type="password" placeholder="AIza..." autocomplete="off" />
+      </div>
+      <div class="form-field">
+        <label for="googleCxInput">Search Engine ID (cx)</label>
+        <input id="googleCxInput" type="text" placeholder="0123456789abcdef:ghijk" autocomplete="off" />
+      </div>
+      <div style="display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-top:16px;">
+        <button class="btn-ghost" type="button" onclick="clearSearchConfig()">Quitar claves</button>
+        <div style="display:flex; gap:8px;">
+          <button class="btn-ghost" type="button" onclick="closeModal('searchConfigModal')">Cancelar</button>
+          <button class="btn-gold" type="button" onclick="saveSearchConfig()">Guardar y Rebuscar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="cartModal" class="modal-backdrop" onclick="backdropClose(event, 'cartModal')">
+    <div class="modal-box">
+      <div class="modal-header">
+        <div>
+          <div class="card-house">Pedido / Cotización</div>
+          <h3 style="font-size:1.1rem; margin-top:2px;">Fragancias Seleccionadas</h3>
+        </div>
+        <button class="modal-close" type="button" onclick="closeModal('cartModal')">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div id="selectedListContainer" class="selected-list"></div>
+      <div style="display:flex; flex-wrap:wrap; gap:10px;">
+        <button class="btn-ghost" type="button" style="flex:1; justify-content:center;" onclick="copySelectionText()">
+          <i class="fa-regular fa-copy"></i> Copiar lista
+        </button>
+        <button class="btn-gold" type="button" style="flex:1.4; justify-content:center;"
+          onclick="sendSelectionWhatsApp()">
+          <i class="fa-brands fa-whatsapp"></i> Enviar por WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="assets/images-manifest.js"></script>
+  <script src="assets/perfume-notes.js"></script>
+  <script>
+    const RAW_CATALOG = [
+      ["ODYSSEY MANDARIN SKY ELIXIR", "X", "ARMAF", "ORIENTAL MADEROSA"],
+      ["ODYSSEY MANDARIN SKY", "M", "ARMAF", "CITRICA GOURMAND"],
+      ["ODYSSEY HOMME", "M", "ARMAF", "ORIENTAL"],
+      ["ODYSSEY HOMME WHITE", "X", "ARMAF", "AMBAR ACUATICO"],
+      ["ODYSSEY CANDEE", "F", "ARMAF", "GOURMAND FRUTAL"],
+      ["ODYSSEY SPECTRA", "X", "ARMAF", "ORIENTAL ESPECIADA"],
+      ["ODYSSEY BA HA MAS", "X", "ARMAF", "ACUATICA MADEROSA"],
+      ["ODYSSEY GO MANGO", "X", "ARMAF", "ORIENTAL FLORAL"],
+      ["ODYSSEY DUBAI CHOCOLAT", "X", "ARMAF", "AMBARADO GOURMAND"],
+      ["CLUB NUIT LEON HEART", "M", "ARMAF", "MADEROSA"],
+      ["CLUB NUIT PRECIEUX", "X", "ARMAF", "ORIENTAL MADEROSA"],
+      ["CLUB DE NUIT INTENSE", "M", "ARMAF", "AROMATICA"],
+      ["CLUB NUIT SILLAGE", "X", "ARMAF", "CITRICA"],
+      ["CLUB NUIT UNTOLD", "X", "ARMAF", "FLORAL"],
+      ["ISLAND BLUE", "F", "ARMAF", "FLORAL FRUTAL"],
+      ["YUM YUM", "F", "ARMAF", "FLORAL FRUTAL"],
+      ["EMIR", "X", "KORBAJ", "FRUTAL ORIENTAL"],
+      ["JADE ROYALE", "X", "KORBAJ", "CITRICO"],
+      ["GAME OF SPADE ROYALE", "X", "JO MILANO", "MADEROSA ESPECIADA"],
+      ["BLUE SEDUCCION", "M", "ANTONIO BANDERAS", "CITRICO"],
+      ["BURBERRY HERO", "M", "BURBERRY", "AMADERADO"],
+      ["STRONGER WITH YOU", "M", "ARMANI", "AMADERADO"],
+      ["ARMANI BLACK CODE", "M", "ARMANI", "AMADERADO"],
+      ["ANIMALE", "M/F", "ANIMALE", "FRUTAL"],
+      ["FITCH MAN", "M", "ABERCROMBIE", "FRUTAL"],
+      ["LUNA ROSSA CARBON", "M", "PRADA", "AROMATICA"],
+      ["PRADA PARADIGME", "M", "PRADA", "ACUATICA MADEROSA"],
+      ["PRADA PARADOX INT", "F", "PRADA", "FRUTAL"],
+      ["BVLGARI MAN IN BLACK", "M", "BVLGARI", "AMADERADO"],
+      ["BVLGARI", "M", "BVLGARI", "CITRICO"],
+      ["AQUA BVLGARY", "M", "BVLGARI", "CITRICO"],
+      ["AQUA MARINE", "M", "BVLGARI", "CITRICO"],
+      ["BVLGARI MAN", "M", "BVLGARI", "AMADERADO"],
+      ["BVLGARI BLV", "M", "BVLGARI", "FRUTAL"],
+      ["OSCAR DE LA RENTA", "M", "OSCAR DE LA RENTA", "AMADERADO"],
+      ["OBSESION", "M", "CALVIN KLEIN", "AMADERADO"],
+      ["EUPHORIA", "M", "CALVIN KLEIN", "AMADERADO"],
+      ["ETERNITY", "M", "CALVIN KLEIN", "AMADERADO"],
+      ["CK ALL", "X", "CALVIN KLEIN", "FRUTAL"],
+      ["212 VIP", "M", "CAROLINA HERRERA", "FRUTAL"],
+      ["212 MEN", "M", "CAROLINA HERRERA", "CITRICO"],
+      ["212 MEN HEROES", "M", "CAROLINA HERRERA", "CITRICO"],
+      ["212 SEXY", "M", "CAROLINA HERRERA", "FRUTAL"],
+      ["212 VIP BLACK", "M", "CAROLINA HERRERA", "AMADERADO"],
+      ["CH", "M", "CAROLINA HERRERA", "AMADERADO"],
+      ["CH PRIVE", "M", "CAROLINA HERRERA", "AMADERADO"],
+      ["CHIC FOR MEN", "M", "CAROLINA HERRERA", "FLORAL"],
+      ["BAD BOY M", "M", "CAROLINA HERRERA", "AMADERADO"],
+      ["CAROLINA HERRERA", "M", "CAROLINA HERRERA", "AMADERADO"],
+      ["EAU DE CARTIER", "M", "CARTIER", "CITRICO"],
+      ["DECLARATION", "M", "CARTIER", "AMADERADO"],
+      ["SANTOS CARTIER", "M", "CARTIER", "CITRICO"],
+      ["BLEU CHANEL L EXCLUSIF", "M", "CHANEL", "FOUGERE AROMATICA"],
+      ["BLEU CHANEL", "M", "CHANEL", "AMADERADO"],
+      ["ALLURE SPORT", "M", "CHANEL", "FLORAL"],
+      ["FAHRENHEIT", "M", "CHRISTIAN DIOR", "AMADERADO"],
+      ["SAUVAGE ELIXIR", "M", "DIOR", "AMADERADO"],
+      ["PIMIENTA SAUVAGE", "M", "DIOR", "AMADERADO"],
+      ["HAPPY", "M", "CLINIQUE", "CITRICO"],
+      ["AVENTUS BY CREED", "M", "CREED", "AMADERADO"],
+      ["MILLESIME IMPERIAL", "M", "CREED", "AMADERADO"],
+      ["SILVER MOUNTAIN", "M", "CREED", "CITRICO"],
+      ["COOL WATER", "M", "DAVIDOFF", "FRUTAL"],
+      ["FUEL FOR LIFE", "M", "DIESEL", "CITRICO"],
+      ["ONLY THE BRAVE", "M", "DIESEL", "AMADERADO"],
+      ["DIESEL PLUS PLUS", "M", "DIESEL", "FRUTAL"],
+      ["BAD DIESEL", "M", "DIESEL", "AMADERADO"],
+      ["DOLCE & GABANNA", "M", "DOLCE & GABBANA", "AMADERADO"],
+      ["LIGHT BLUE", "M", "DOLCE & GABBANA", "CITRICO"],
+      ["THE ONE", "M", "DOLCE & GABBANA", "AMADERADO"],
+      ["K", "M", "DOLCE & GABBANA", "AMADERADO"],
+      ["ACQUA DI GIO ELIXIR", "M", "GIORGIO ARMANI", "AMADERADO CITRICO"],
+      ["ACQUA DI GIO PROFUNDO", "M", "GIORGIO ARMANI", "AMADERADO CITRICO"],
+      ["ACQUA DI GIO PROFUMO", "M", "GIORGIO ARMANI", "MARINO"],
+      ["AQUA DI GIO", "M", "GIORGIO ARMANI", "CITRICO"],
+      ["GIVENCHY BLUE", "M", "GIVENCHY", "CITRICO"],
+      ["GUCCI GUILTY", "M", "GUCCI", "AMADERADO"],
+      ["GUCCI BY GUCCI", "M", "GUCCI", "AMADERADO"],
+      ["GUCCI GUILTY BLACK", "M", "GUCCI", "AMADERADO"],
+      ["HUGO RED", "M", "HUGO BOSS", "FRUTAL"],
+      ["INFINITY M", "M", "HUGO BOSS", "FRUTAL"],
+      ["BOSS ORANGE", "M", "HUGO BOSS", "FRUTAL"],
+      ["BOSS BOTTLE UNLIMITED", "M", "HUGO BOSS", "CITRICO"],
+      ["BOSS HUGO BOSS", "M", "HUGO BOSS", "AMADERADO"],
+      ["HUGO ENERGISE", "M", "HUGO BOSS", "CITRICO"],
+      ["REVERSED", "M", "HUGO BOSS", "FRUTAL"],
+      ["BOSS BOTTLED NIGHT", "M", "HUGO BOSS", "AMADERADO"],
+      ["BOSS THE SCENT", "M", "HUGO BOSS", "AMADERADO"],
+      ["ISSEY MIYAKE", "M", "ISSEY MIYAKE", "AMADERADO"],
+      ["ULTRAMALE", "M", "JEAN PAUL GAULTIER", "FRUTAL"],
+      ["LE BEAU PARADISE GARDEN", "M", "JEAN PAUL GAULTIER", "FRUTAL"],
+      ["LE BEAU LE PARFUM", "M", "JEAN PAUL GAULTIER", "AMBARADO"],
+      ["LE MALE ELIXIR ABSOLU", "M", "JEAN PAUL GAULTIER", "MADEROSA AROMATICA"],
+      ["LE MALE ELIXIR", "M", "JEAN PAUL GAULTIER", "FRUTAL AMADERADO"],
+      ["LE MALE JPG", "M", "JEAN PAUL GAULTIER", "FRUTAL"],
+      ["SCANDAL ABSOLUT", "M", "JEAN PAUL GAULTIER", "MADEROSA FRUTAL"],
+      ["SCANDAL", "M", "JEAN PAUL GAULTIER", "FRUTAL"],
+      ["L.12.12 VERT", "M", "LACOSTE", "AMADERADO"],
+      ["L.12.12 BLEU", "M", "LACOSTE", "CITRICO"],
+      ["L.12.12 MAGNETIC", "M", "LACOSTE", "CITRICO"],
+      ["LACOSTE CHALLENGE", "M", "LACOSTE", "FLORAL"],
+      ["LACOSTE ESSENTIAL", "M", "LACOSTE", "FRUTAL"],
+      ["LACOSTE RED", "M", "LACOSTE", "CITRICO"],
+      ["L.12.12 BLANC", "M", "LACOSTE", "AMADERADO"],
+      ["L.12.12 NOIR", "M", "LACOSTE", "AMADERADO"],
+      ["TED LAPIDUS", "M", "LAPIDUS", "AMADERADO"],
+      ["SOLO LOEWE", "M", "LOEWE", "AMADERADO"],
+      ["STAR WALKER", "M", "MONT BLANC", "AMADERADO"],
+      ["EMBLEM", "M", "MONT BLANC", "FRUTAL"],
+      ["LEGEND SPIRIT", "M", "MONT BLANC", "FRUTAL AMADERADO"],
+      ["LEGEND", "M", "MONT BLANC", "FRUTAL"],
+      ["EXPLORER", "M", "MONT BLANC", "FRUTAL"],
+      ["NAUTICA", "M", "NAUTICA", "CITRICO"],
+      ["MY VOYAGE", "M", "NAUTICA", "FRUTAL"],
+      ["PHANTOM RED", "M", "PACO RABANNE", "ORIENTAL MADEROSA"],
+      ["PHANTOM", "M", "PACO RABANNE", "FRUTAL"],
+      ["INVICTUS LEGEND", "M", "PACO RABANNE", "FRUTAL"],
+      ["INVICTUS VICTORY ELIXIR", "M", "PACO RABANNE", "AVAINILLADO FRESCO"],
+      ["INVICTUS VICTORY", "M", "PACO RABANNE", "FRUTAL"],
+      ["INVICTUS", "M", "PACO RABANNE", "FRUTAL"],
+      ["INVICTUS PLATINUM", "M", "PACO RABANNE", "AMADERADO"],
+      ["BLACK XS BE LEGEND", "M", "PACO RABANNE", "FRUTAL"],
+      ["BLACK L' EXCESS", "M", "PACO RABANNE", "FRUTAL"],
+      ["BLACK XS", "M", "PACO RABANNE", "FRUTAL"],
+      ["BLACK XS L' APHRODISIAQUE", "M", "PACO RABANNE", "FRUTAL"],
+      ["BLACK XS PURE", "M", "PACO RABANNE", "FRUTAL"],
+      ["MILLION GOLD", "M", "PACO RABANNE", "MADEROSA AROMATICA"],
+      ["ONE MILLION ELIXIR", "M", "PACO RABANNE", "FRUTAL"],
+      ["ONE MILLION LUCKY", "M", "PACO RABANNE", "FRUTAL"],
+      ["ONE MILLION", "M", "PACO RABANNE", "AMADERADO"],
+      ["SOLEIL BLANC", "X", "TOM FORD", "CITRICA"],
+      ["COSTA AZZURA", "X", "TOM FORD", "MADEROSA ESPECIADA"],
+      ["FUCKING FABULOUS", "X", "TOM FORD", "AROMATICA"],
+      ["OMBRE LEATHER", "X", "TOM FORD", "AMADERADO"],
+      ["IMAGINATION", "X", "LOUIS VUITTON", "CITRICA AROMATICA"],
+      ["OMBRE NOMADE", "X", "LOUIS VUITTON", "AMADERADO"],
+      ["PACIFIC CHILL", "X", "LOUIS VUITTON", "CITRICO"],
+      ["PARIS HILTON", "M", "PARIS HILTON", "FRUTAL"],
+      ["PERRY ELLIS 360°", "M", "PERRY ELLIS", "AMADERADO"],
+      ["360 RED", "M", "PERRY ELLIS", "FRUTAL"],
+      ["POLO SPORT", "M", "RALPH LAURENT", "FRUTAL"],
+      ["POLO RED", "M", "RALPH LAURENT", "FRUTAL"],
+      ["POLO BLUE", "M", "RALPH LAURENT", "CITRICO"],
+      ["ANGEL", "M", "THIERRY MUGLER", "AMADERADO"],
+      ["TOMMY HILFIGER", "M", "TOMMY HILFIGER", "AMADERADO"],
+      ["EAU FRAICHE", "M", "VERSACE", "CITRICO"],
+      ["EROS ENERGY", "M", "VERSACE", "CITRICA MADEROSA"],
+      ["EROS VERSACE", "M", "VERSACE", "FRUTAL"],
+      ["VERSACE POUR HOMME", "M", "VERSACE", "CITRICO"],
+      ["EROS FLAME", "M", "VERSACE", "FRUTAL"],
+      ["SPICEBOMB EXTREME", "M", "VIKTOR & ROLF", "AMADERADO"],
+      ["SWISS ARMY", "M", "VICTORINOX", "CITRICO"],
+      ["ZLATAN POUR MEN", "M", "ZLATAN", "AMADERADO"],
+      ["TRIBECCA", "X", "BOND NO. 9", "ORIENTAL GOURMAND"],
+      ["BLEECKER ST", "X", "BOND NO. 9", "CITRICO"],
+      ["AMBER OUD PRIVATE EDITION", "X", "AL HARAMAIN", "MADEROSA CHIPRE"],
+      ["AMBER OUD CARBON", "X", "AL HARAMAIN", "MADEROSA AMBARADO"],
+      ["AMBER OUD GOLD", "X", "AL HARAMAIN", "FRUTAL"],
+      ["AMBER OUD AQUA DUBAI", "X", "AL HARAMAIN", "AROMATICA CITRICA"],
+      ["AMBER OUD ROUGE", "X", "AL HARAMAIN", "FLORAL"],
+      ["TOY BOY", "M", "MOSCHINO", "AMADERADO"],
+      ["IL MEXICO", "X", "ILMIN", "FRUTAL AMADERADO"],
+      ["IL OOMPH", "X", "ILMIN", "FLORAL FRUTAL"],
+      ["IL EROTIC", "X", "ILMIN", "FRUTAL FLORAL"],
+      ["IL EGO", "X", "ILMIN", "AMADERADO"],
+      ["IL SATIVA", "X", "ILMIN", "AMADERADO"],
+      ["IL ROSSO", "X", "ILMIN", "FLORAL"],
+      ["IL FEMME", "X", "ILMIN", "CITRICO"],
+      ["IL VITA", "X", "ILMIN", "CITRICO"],
+      ["IL BORDEAUX", "X", "ILMIN", "FRUTAL"],
+      ["IL ORGASME", "X", "ILMIN", "FRUTAL"],
+      ["IL KAKUNO", "X", "ILMIN", "FRUTAL"],
+      ["VELVET GOLD", "X", "ORIENTICA", "FLORAL"],
+      ["OUD ZAFRON", "X", "ORIENTICA", "AMADERADO"],
+      ["AMBER ROUGE", "X", "ORIENTICA", "FLORAL"],
+      ["AMBER ROYAL", "X", "ORIENTICA", "FRUTAL"],
+      ["HAWAS FOR HIM", "M", "RASASI", "FLORAL"],
+      ["UOMO", "M", "FERRAGAMO", "AMADERADO"],
+      ["INSTANT CRUSH", "X", "MANCERA", "AMADERADO CITRICO"],
+      ["VIKING RIO", "X", "BHARARA", "CITRICA CHIPRE"],
+      ["BHARARA NICHE", "X", "BHARARA", "CITRICA CHIPRE"],
+      ["BHARARA KING", "X", "BHARARA", "FRUTAL"],
+      ["BORN IN ROMA GREEN", "M", "VALENTINO", "GOURMAND FLORAL"],
+      ["BORN IN ROMA IVORY", "M", "VALENTINO", "AROMATICA MADEROSA"],
+      ["BORN IN ROMA PURPLE MELANCHOLIA", "X", "VALENTINO", "FOUGERE ORIENTAL"],
+      ["BORN IN ROMA", "M", "VALENTINO", "FOUGERE"],
+      ["VALENTINO UOMO", "M", "VALENTINO", "AMADERADO"],
+      ["THE MATCHA 26", "X", "LE LABO", "CITRICO"],
+      ["LAVANDE 31", "X", "LE LABO", "AROMATICA FOUGERE"],
+      ["BERGAMOTE 22", "X", "LE LABO", "AMBAR CITRICO"],
+      ["SANTAL 33", "X", "LE LABO", "AMADERADO"],
+      ["ALTHAIR", "M", "PARFUMS DE MARLY", "AMBARADO VAINILLA"],
+      ["LAYTON", "M", "PARFUMS DE MARLY", "AMADERADO"],
+      ["PEGASUS", "M", "PARFUMS DE MARLY", "AMADERADO"],
+      ["FIRE ON ICE", "X", "LATTAFA", "ORIENTAL FRUTAL"],
+      ["AFEEF", "X", "LATTAFA", "ESPECIADO SUAVE"],
+      ["TERIAQ INTENSE", "X", "LATTAFA", "ORIENTAL ESPECIADA"],
+      ["ECLAIRE", "F", "LATTAFA", "DULCE AMIELADO"],
+      ["MAYAR", "F", "LATTAFA", "FLORAL FRUTAL"],
+      ["MAYAR CHERRY INTENSE", "F", "LATTAFA", "ORIENTAL VAINILLA"],
+      ["YARA CANDY", "F", "LATTAFA", "FRUTAL"],
+      ["YARA ELIXIR", "F", "LATTAFA", "FRUTAL"],
+      ["MOCCA YARA", "X", "LATTAFA", "FRUTAL"],
+      ["NOBLE BLUSH", "F", "LATTAFA", "FRUTAL"],
+      ["BADEE AL OUD HONOR & GLORY", "X", "LATTAFA", "ORIENTAL"],
+      ["BADEE AL OUD AMETHYST", "X", "LATTAFA", "VAINILLA"],
+      ["BADEE AL OUD SUBLIME", "X", "LATTAFA", "FRUTAL"],
+      ["BADEE AL OUD FOR GLORY", "X", "LATTAFA", "ORIENTAL"],
+      ["SHAHEEN SILVER", "X", "LATTAFA", "CITRICA MADEROSA"],
+      ["FAKHAR BLACK", "M", "LATTAFA", "AMADERADO"],
+      ["EMEER", "X", "LATTAFA", "AROMATICA BALSAMICO"],
+      ["KHAMRAH QAHWA", "X", "LATTAFA", "ORIENTAL GOURMAND"],
+      ["KHAMRAH DUKHAN", "X", "LATTAFA", "AMBAR AHUMADO"],
+      ["KHAMRAH", "X", "LATTAFA", "ORIENTAL FRUTAL"],
+      ["ASAD BOURBON", "M", "LATTAFA", "CACAO ATALCADO"],
+      ["ASAD ZANZIBAR", "M", "LATTAFA", "FOUGERE AROMATICA"],
+      ["ASAD", "M", "LATTAFA", "AMADERADO"],
+      ["ASAD ELIXIR", "M", "LATTAFA", "GOURMAND"],
+      ["MALLOW MADNESS", "F", "LATTAFA", "AVAINILLADO ALMIZCLADO"],
+      ["BERRY ON TOP", "F", "LATTAFA", "DULCE ALMIZCLADO"],
+      ["ART OF UNIVERSE", "X", "LATTAFA", "AMBARADO FRUTAL"],
+      ["PISA", "M", "LATTAFA", "CITRICO AROMATICO"],
+      ["ATLAS", "X", "LATTAFA", "MARINO BALSAMICO"],
+      ["MUSAMAN BLACK INTENSE", "X", "LATTAFA", "ORIENTAL MADEROSA"],
+      ["QAED AL FURSAN", "X", "LATTAFA", "FRESCO ESPECIADO"],
+      ["L AVENTURE FEMME", "F", "AL HARAMAIN", "FLORAL ORIENTAL"],
+      ["FANTASY", "F", "BRITNEY SPEARS", "FRUTAL"],
+      ["BURBERRY", "F", "BURBERRY", "FRUTAL"],
+      ["BURBERRY HER", "F", "BURBERRY", "FLORAL"],
+      ["OMNIA CORAL", "F", "BVLGARI", "FLORAL"],
+      ["OMNIA CRISTAL", "F", "BVLGARI", "FLORAL"],
+      ["OMNIA PINK", "F", "BVLGARI", "CITRICO"],
+      ["OMNIA AMETHYSTE", "F", "BVLGARI", "FLORAL"],
+      ["PETITS ET MAMANS", "F", "BVLGARI", "FLORAL MADEROSA"],
+      ["BVLGARI FEMME", "F", "BVLGARI", "FLORAL"],
+      ["EUPHORIA", "F", "CALVIN KLEIN", "CITRICO"],
+      ["CK ALL BE", "X", "CALVIN KLEIN", "CITRICO"],
+      ["CK IN 2 U", "F", "CALVIN KLEIN", "CITRICO"],
+      ["ETERNITY", "F", "CALVIN KLEIN", "AMADERADO"],
+      ["CK ONE", "X", "CALVIN KLEIN", "FRUTAL"],
+      ["212 SEXY", "F", "CAROLINA HERRERA", "FRUTAL"],
+      ["212 VIP", "F", "CAROLINA HERRERA", "FRUTAL"],
+      ["212", "F", "CAROLINA HERRERA", "FLORAL"],
+      ["CAROLINA HERRERA", "F", "CAROLINA HERRERA", "AMADERADO"],
+      ["CH", "F", "CAROLINA HERRERA", "CITRICO"],
+      ["212 VIP ROSÉ", "F", "CAROLINA HERRERA", "FRUTAL"],
+      ["212 FOREVER YOUNG", "F", "CAROLINA HERRERA", "GOURMAND"],
+      ["VERY GOOD GIRL", "F", "CAROLINA HERRERA", "FRUTAL"],
+      ["GOOD GIRL BLUSH", "F", "CAROLINA HERRERA", "FLORAL FRUTAL"],
+      ["GOOD GIRL BLUSH ELIXIR", "F", "CAROLINA HERRERA", "FLORAL FRUTAL"],
+      ["GOOD GIRL LEGERE", "F", "CAROLINA HERRERA", "FRUTAL"],
+      ["GOOD GIRL VELVET FATALE", "F", "CAROLINA HERRERA", "FRUTAL"],
+      ["GOOD GIRL", "F", "CAROLINA HERRERA", "FRUTAL"],
+      ["GOLD MYRRH ABSOLUT", "X", "CAROLINA HERRERA", "AMADERADO"],
+      ["MUST CARTIER", "F", "CARTIER", "AMADERADO"],
+      ["AMOR AMOR", "F", "CACHAREL", "FRUTAL"],
+      ["CHANEL N° 5", "F", "CHANEL", "AMADERADO"],
+      ["COCO MADEMOISELLE", "F", "CHANEL", "AMADERADO"],
+      ["CHANCE SPLENDIDE", "F", "CHANEL", "CITRICO"],
+      ["CHANCE EAU FRAICHE", "F", "CHANEL", "CITRICO"],
+      ["CHANCE EAU TENDRE", "F", "CHANEL", "CITRICO"],
+      ["CHANCE", "F", "CHANEL", "AMADERADO"],
+      ["MISS DIOR", "F", "DIOR", "FLORAL"],
+      ["JADORE", "F", "CHRISTIAN DIOR", "FLORAL"],
+      ["HAPPY", "F", "CLINIQUE", "FLORAL"],
+      ["SPRING FLOWER", "F", "CREED", "FRUTAL"],
+      ["CUSTO BARCELONA", "F", "CUSTO BARCELONA", "FRUTAL"],
+      ["BE DELICIOUS", "F", "DKNY", "CITRICO"],
+      ["QUEEN", "F", "DOLCE & GABBANA", "AROMATICA"],
+      ["3 L'IMPERATRICE", "F", "DOLCE & GABBANA", "FLORAL"],
+      ["LIGHT BLUE", "F", "DOLCE & GABBANA", "CITRICO"],
+      ["THE ONE", "F", "DOLCE & GABBANA", "FLORAL"],
+      ["DIAMANTES BLANCOS", "F", "ELIZABETH TAYLOR", "AMADERADO"],
+      ["AGUA DE SOL", "F", "ESCADA", "FRUTAL"],
+      ["TAJ SUNSET", "F", "ESCADA", "FRUTAL"],
+      ["MOON SPARKLE", "F", "ESCADA", "FRUTAL"],
+      ["ROCK IN RIO", "F", "ESCADA", "FRUTAL"],
+      ["CHERRY IN THE AIR", "F", "ESCADA", "FRUTAL"],
+      ["FIESTA CARIOCA", "F", "ESCADA", "FRUTAL"],
+      ["SORBETO ROSSO", "F", "ESCADA", "FRUTAL"],
+      ["ACQUA DI GIOIA", "F", "GIORGIO ARMANI", "FRUTAL"],
+      ["ACQUA DI GIO", "F", "GIORGIO ARMANI", "FLORAL"],
+      ["AMARIGE", "F", "GIVENCHY", "FLORAL"],
+      ["ANGE OU DEMON", "F", "GIVENCHY", "FRUTAL"],
+      ["L INTERDIT", "F", "GIVENCHY", "ORIENTAL FLORAL"],
+      ["RUSH GUCCI", "F", "GUCCI", "FRUTAL"],
+      ["GUCCI GUILTY", "F", "GUCCI", "FRUTAL"],
+      ["GUESS GOLD", "F", "GUESS", "AMADERADO"],
+      ["GUESS", "F", "GUESS", "FRUTAL"],
+      ["BOSS THE SCENT", "F", "HUGO BOSS", "FRUTAL"],
+      ["HUGO BOSS", "F", "HUGO BOSS", "AMADERADO"],
+      ["BOSS ORANGE", "F", "HUGO BOSS", "FRUTAL"],
+      ["L EAU D ISSEY", "F", "ISSEY MIYAKE", "FLORAL"],
+      ["SCANDAL", "F", "JEAN PAUL GAULTIER", "FRUTAL"],
+      ["JEAN PAUL", "F", "JEAN PAUL GAULTIER", "FRUTAL"],
+      ["HALLOWEEN", "F", "JESUS DEL POZO", "FRUTAL"],
+      ["LACOSTE", "F", "LACOSTE", "FRUTAL"],
+      ["L.12.12 NATURAL", "F", "LACOSTE", "CITRICO"],
+      ["L.12.12 ELEGANT", "F", "LACOSTE", "CITRICO"],
+      ["L.12.12 SPARKLING", "F", "LACOSTE", "FRUTAL"],
+      ["L.12.12 MAGNETIC", "F", "LACOSTE", "FRUTAL"],
+      ["TOUCH OF PINK", "F", "LACOSTE", "FRUTAL"],
+      ["LA VIE EST BELLE L'ELIXIR", "F", "LANCOME", "FLORAL FRUTAL"],
+      ["LA VIE EST BELLE", "F", "LANCOME", "FRUTAL"],
+      ["MIRACLE", "F", "LANCOME", "FLORAL"],
+      ["MODERN PRINCESS", "F", "LANVIN", "FRUTAL"],
+      ["LOLITA LEMPICKA", "F", "LOLITA LEMPICKA", "FRUTAL"],
+      ["FUNNY", "F", "MOSCHINO", "CITRICO"],
+      ["TOY 2 PEAR", "X", "MOSCHINO", "CITRICO"],
+      ["TOY 2 BUBBLE GUM", "X", "MOSCHINO", "FRUTAL"],
+      ["TOY 2", "F", "MOSCHINO", "AMADERADO"],
+      ["I LOVE LOVE", "F", "MOSCHINO", "CITRICO"],
+      ["FRESH PINK", "F", "MOSCHINO", "CITRICO"],
+      ["FRESH GOLD", "F", "MOSCHINO", "FLORAL"],
+      ["FAME", "F", "PACO RABANNE", "ALMIZCLADA"],
+      ["BLACK XS", "F", "PACO RABANNE", "FRUTAL"],
+      ["LADY MILLION", "F", "PACO RABANNE", "FRUTAL"],
+      ["OLYMPEA", "F", "PACO RABANNE", "FRUTAL"],
+      ["PARIS HILTON", "F", "PARIS HILTON", "FRUTAL"],
+      ["HEIRESS", "F", "PARIS HILTON", "FRUTAL"],
+      ["CAN CAN", "F", "PARIS HILTON", "FRUTAL"],
+      ["PASSPORT PARIS", "F", "PARIS HILTON", "FRUTAL"],
+      ["PERRY ELLIS 360°", "F", "PERRY ELLIS", "FLORAL"],
+      ["VIVA LA JUICY", "F", "JUICY COUTURE", "FRUTAL"],
+      ["RALPH", "F", "RALPH LAURENT", "FRUTAL"],
+      ["TRIBU", "F", "BENETTON", "AMADERADO"],
+      ["MEOW", "F", "KATY PERRY", "FRUTAL"],
+      ["S BY SHAKIRA", "F", "SHAKIRA", "CITRICO"],
+      ["ANGEL", "F", "THIERRY MUGLER", "FRUTAL"],
+      ["TOMMY GIRL", "F", "TOMMY HILFIGER", "FLORAL"],
+      ["VERSENSE", "F", "VERSACE", "CITRICO FLORAL"],
+      ["BRIGHT CRYSTAL", "F", "VERSACE", "FRUTAL"],
+      ["BRIGHT CRYSTAL ABSOLU", "F", "VERSACE", "FLORAL"],
+      ["YELLOW DIAMOND", "F", "VERSACE", "FLORAL"],
+      ["ENDLESS LOVE", "F", "VICTORIA'S SECRET", "FRUTAL"],
+      ["BOMBSHELL", "F", "VICTORIA'S SECRET", "FRUTAL"],
+      ["COCONUT PASSION", "F", "VICTORIA'S SECRET", "FRUTAL"],
+      ["GIVE ME LOVE", "F", "VICTORIA'S SECRET", "FRUTAL"],
+      ["GORGEOUS", "F", "VICTORIA'S SECRET", "FRUTAL"],
+      ["JUICED BERRY", "F", "VICTORIA'S SECRET", "FRUTAL"],
+      ["MANGO TEMPTATION", "F", "VICTORIA'S SECRET", "FRUTAL"],
+      ["PURE SEDUCTION", "F", "VICTORIA'S SECRET", "FRUTAL"],
+      ["VICTORIA ANGEL", "F", "VICTORIA'S SECRET", "FRUTAL"],
+      ["SWISS ARMY", "F", "VICTORINOX", "FLORAL"],
+      ["ARABIANS TONKA", "X", "MONTALE", "FRUTAL"],
+      ["STARRY NIGHTS", "X", "MONTALE", "FRUTAL"],
+      ["ROSE MUSK", "X", "MONTALE", "FLORAL"],
+      ["INTENSE CAFÉ RISTRETTO", "X", "MONTALE", "FRUTAL"],
+      ["NEPAL OUD", "X", "MONTALE", "AMADERADO"],
+      ["BACCARAT ROUGE 540", "X", "MAISON FRANCIS KURKDJIAN", "AMADERADO"],
+      ["DAHAB", "F", "KAJAL", "FLORAL"],
+      ["PERFECT", "F", "MARC JACOBS", "CITRICO"],
+      ["DELINA EXCLUSIF", "X", "PARFUMS DE MARLY", "FLORAL"],
+      ["DELINA", "F", "PARFUMS DE MARLY", "FLORAL"],
+      ["SWEET LIKE CANDY", "F", "ARIANA GRANDE", "FRUTAL"],
+      ["THANK U, NEXT", "F", "ARIANA GRANDE", "FRUTAL"],
+      ["CLOUD", "F", "ARIANA GRANDE", "FLORAL FRUTAL"],
+      ["CLOUD PINK", "F", "ARIANA GRANDE", "FRUTAL"],
+      ["MOD VANILLA", "F", "ARIANA GRANDE", "FRUTAL"],
+      ["R.E.M", "F", "ARIANA GRANDE", "FRUTAL"],
+      ["ORZA", "X", "TIZIANA TERENZI", "CITRICO"],
+      ["ANDROMEDA", "X", "TIZIANA TERENZI", "FLORAL"],
+      ["OUD FOR GREATNESS", "X", "INITIO", "AMADERADO"],
+      ["ATOMIC ROSE", "X", "INITIO", "FLORAL"],
+      ["AHLI VIRGO", "X", "AHLI", "FRUTAL MIEL"],
+      ["AHLI VEGA", "X", "AHLI", "CITRICA"],
+      ["AHLI OCTANS", "X", "AHLI", "AMADERADA"],
+      ["AHLI AURIGA", "X", "AHLI", "AMADERADO"],
+      ["AHLI KARPOS", "X", "AHLI", "FRUTAL"],
+      ["AHLI PEGASUS", "X", "AHLI", "AMADERADO FRUTAL"],
+      ["AHLI CORVUS", "X", "AHLI", "FLORAL FRUTAL"],
+      ["9 P.M NIGHT OUT", "X", "AFNAN", "MADEROSA ESPECIADA"],
+      ["9 P.M ELIXIR", "X", "AFNAN", "FLORAL DULCE"],
+      ["9 A.M DIVE", "X", "AFNAN", "AROMATICA ACUATICA"],
+      ["9 P.M REBEL", "X", "AFNAN", "FRUTAL GOURMAND"],
+      ["9 P.M", "M", "AFNAN", "AMADERADO"],
+      ["9 A.M", "F", "AFNAN", "AMBARADO"],
+      ["9 PM POUR FEMME", "F", "AFNAN", "FRUTAL"],
+      ["Y ELIXIR", "M", "YVES SAINT LAURENT", "AROMATICA PICANTE"],
+      ["TORINO 22", "X", "XERJOFF", "CARAMELO AMADERADO"],
+      ["ERBA PURA", "X", "XERJOFF", "FRUTAL"],
+      ["SUNGRIA", "X", "LORENZO PAZZAGLIA", "FLORAL CITRICA"],
+      ["SUMMER HAMMER", "X", "LORENZO PAZZAGLIA", "FLORAL CITRICA"],
+      ["NEXT GIRLFRIEND", "F", "JUSTIN BIEBER", "FLORAL FRUTAL"],
+      ["OUD MARACUJA", "X", "MAISON CRIVELLI", "FRUTAL"],
+      ["MESSI", "M", "MESSI", "AROMATICA MADEROSA"],
+      ["HUGO BOSS X SUPERMAN", "M", "HUGO BOSS", "PACHULI DULCE"],
+      ["FARAOH RAMSES", "M", "BHARARA", "CARAMELO CALIDO"],
+      ["VULCAN FEU", "X", "FRENCH AVENUE", "TROPICAL AMBAR"],
+      ["BFF KIM KARDASHIAN", "F", "KKW", "AFRUTADO TROPICAL"],
+      ["FRAGARIA", "F", "CREED", "AFRUTADO FLORAL"],
+      ["CARMINA", "F", "CREED", "ROSA VIOLETA ALMIZCLADO"],
+      ["GUETTO", "M", "RYAN CASTRO", "MADEROSA ESPECIADA"],
+      ["BORN IN ROMA INTENSE", "M", "VALENTINO", "ORIENTAL VAINILLA"],
+      ["EXPLORER XTREME", "M", "MONT BLANC", "AMADERADO AROMATICO"],
+      ["MYSLF ABSOLU", "M", "YVES SAINT LAURENT", "AMADERADO FLORAL"],
+      ["PERFECT ABSOLUTE", "X", "MARC JACOBS", "ORIENTAL GOURMAND"],
+      ["DYNASTY", "X", "LATTAFA", "AROMATICA AMBARADA"],
+      ["DRUNK LOVERS", "X", "BORNTOSTANDOUT", "ORIENTAL ESPECIADA"],
+      ["KOLADA", "F", "KAJAL", "FRUTAL TROPICAL"],
+      ["BLACK CODE ELIXIR", "M", "GIORGIO ARMANI", "ORIENTAL CUERO"],
+      ["LOST CHERRY", "X", "TOM FORD", "ORIENTAL FRUTAL"],
+      ["ATTRAPE-REVES", "F", "LOUIS VUITTON", "FLORAL ORIENTAL"],
+      ["SYMPHONY", "X", "LOUIS VUITTON", "CITRICO AROMATICO"],
+      ["HIS CONFESSION", "M", "LATTAFA", "ORIENTAL AMADERADA"],
+      ["HER CONFESSION", "F", "LATTAFA", "ORIENTAL FLORAL"],
+      ["DONNA BORN IN ROMA", "F", "VALENTINO", "FLORAL ORIENTAL"],
+      ["ODYSSEY AQUA", "M", "ARMAF", "ACUATICA AROMATICA"],
+      ["DIVINE COUTURE", "F", "JEAN PAUL GAULTIER", "FLORAL GOURMAND"],
+      ["TOY BOY 2", "M", "MOSCHINO", "ESPECIADA AMADERADA"],
+      ["TOY 2 YUMMY", "F", "MOSCHINO", "CITRICA FLORAL"],
+      ["STELLAR TIMES", "X", "LOUIS VUITTON", "ORIENTAL AMBARADA"]
+    ];
+
+    const WHATSAPP_NUMBER = "573105964755";
+    const STORAGE_CUSTOM_PHOTOS = "shinefragancias_custom_photos_v1";
+    const STORAGE_AUTO_CACHE = "shinefragancias_auto_photo_cache_v2";
+    const STORAGE_SEARCH_CONFIG = "shinefragancias_search_api_v1";
+    const STORAGE_CART = "shinefragancias_selected_cart_v1";
+
+    const catalog = RAW_CATALOG.map(([name, gender, house, family], idx) => ({
+      id: idx + 1,
+      name,
+      gender,
+      house,
+      family
+    }));
+
+    let customPhotos = JSON.parse(localStorage.getItem(STORAGE_CUSTOM_PHOTOS) || "{}");
+    let autoPhotoCache = JSON.parse(localStorage.getItem(STORAGE_AUTO_CACHE) || "{}");
+    let searchConfig = JSON.parse(localStorage.getItem(STORAGE_SEARCH_CONFIG) || "{}");
+    let selectedIds = JSON.parse(localStorage.getItem(STORAGE_CART) || "[]");
+
+    let activeGender = "ALL";
+    let activeFamily = "ALL";
+    let activePhotoId = null;
+
+    const photoQueue = [];
+    const inFlightPhotoIds = new Set();
+    let activeWorkers = 0;
+    const MAX_WORKERS = 3;
+    let cardPhotoObserver = null;
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    function populateHousesSelect() {
+      const select = document.getElementById("houseSelect");
+      const houses = [...new Set(catalog.map(p => p.house))].sort((a, b) => a.localeCompare(b));
+      houses.forEach(h => {
+        const opt = document.createElement("option");
+        opt.value = h;
+        opt.textContent = h;
+        select.appendChild(opt);
+      });
+    }
+
+    function formatGenderLabel(g) {
+      if (g === "F") return "Femenino";
+      if (g === "M") return "Masculino";
+      if (g === "X" || g === "M/F") return "Unisex";
+      return g;
+    }
+
+    function getPerfumeNotes(item) {
+      const notesMap = window.PERFUME_NOTES || {};
+      return notesMap[String(item.id)] || null;
+    }
+
+    function getFilteredCatalog() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const house = document.getElementById("houseSelect").value;
+      const sort = document.getElementById("sortSelect").value;
+
+      let list = catalog.filter(item => {
+        if (activeGender !== "ALL") {
+          const effectiveGender = item.gender === "M/F" ? "X" : item.gender;
+          if (effectiveGender !== activeGender) return false;
+        }
+        if (activeFamily !== "ALL" && !item.family.toUpperCase().includes(activeFamily)) return false;
+        if (house !== "ALL" && item.house !== house) return false;
+        if (q) {
+          const n = getPerfumeNotes(item);
+          const notesText = n ? [...(n.top || []), ...(n.heart || []), ...(n.base || [])].join(" ") : "";
+          const hay = `${item.name} ${item.house} ${item.family} ${formatGenderLabel(item.gender)} ${notesText}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (sort === "name-asc") {
+        list = [...list].sort((a, b) => a.name.localeCompare(b.name));
+      } else if (sort === "house-asc") {
+        list = [...list].sort((a, b) => a.house.localeCompare(b.house) || a.name.localeCompare(b.name));
+      }
+      return list;
+    }
+
+    const BRAND_ALIASES = {
+      "CHRISTIAN DIOR": ["dior", "christian dior", "parfums christian dior"],
+      "DIOR": ["dior", "christian dior", "parfums christian dior"],
+      "GIORGIO ARMANI": ["giorgio armani", "armani", "emporio armani"],
+      "ARMANI": ["armani", "giorgio armani", "emporio armani"],
+      "CAROLINA HERRERA": ["carolina herrera", "herrera"],
+      "DOLCE & GABBANA": ["dolce gabbana", "dolce & gabbana", "d&g"],
+      "JEAN PAUL GAULTIER": ["jean paul gaultier", "gaultier", "jpg"],
+      "PACO RABANNE": ["paco rabanne", "rabanne"],
+      "RALPH LAURENT": ["ralph lauren", "ralph laurent", "polo ralph lauren"],
+      "CALVIN KLEIN": ["calvin klein", "ck"],
+      "YVES SAINT LAURENT": ["yves saint laurent", "ysl"],
+      "THIERRY MUGLER": ["thierry mugler", "mugler"],
+      "PARFUMS DE MARLY": ["parfums de marly", "de marly", "pdm"],
+      "MAISON FRANCIS KURKDJIAN": ["maison francis kurkdjian", "francis kurkdjian", "mfk"],
+      "MONT BLANC": ["montblanc", "mont blanc"],
+      "LANCOME": ["lancome", "lancôme"],
+      "VIKTOR & ROLF": ["viktor rolf", "viktor & rolf", "viktor&rolf"],
+      "VICTORIA'S SECRET": ["victoria secret", "victorias secret", "victoria's secret"],
+      "ANTONIO BANDERAS": ["antonio banderas", "banderas"],
+      "AL HARAMAIN": ["al haramain", "haramain"],
+      "BVLGARI": ["bvlgari", "bulgari"],
+      "LAPIDUS": ["ted lapidus", "lapidus"],
+      "FERRAGAMO": ["salvatore ferragamo", "ferragamo"],
+      "ABERCROMBIE": ["abercrombie", "abercrombie fitch", "abercrombie & fitch"],
+      "KKW": ["kkw", "kkw fragrance", "kim kardashian"]
+    };
+
+    const CATALOG_QUERY_FIXES = {
+      "ODYSSEY BA HA MAS": "Odyssey Bahamas",
+      "ODYSSEY DUBAI CHOCOLAT": "Odyssey Dubai Chocolate",
+      "CLUB NUIT LEON HEART": "Club de Nuit Lionheart",
+      "CLUB NUIT PRECIEUX": "Club de Nuit Precieux",
+      "CLUB NUIT SILLAGE": "Club de Nuit Sillage",
+      "CLUB NUIT UNTOLD": "Club de Nuit Untold",
+      "BLUE SEDUCCION": "Blue Seduction",
+      "FITCH MAN": "Fierce",
+      "PRADA PARADIGME": "Paradigme",
+      "PRADA PARADOX INT": "Paradoxe Intense",
+      "AQUA BVLGARY": "Aqva Pour Homme",
+      "AQUA MARINE": "Aqva Pour Homme Marine",
+      "OBSESION": "Obsession",
+      "BAD BOY M": "Bad Boy",
+      "PIMIENTA SAUVAGE": "Sauvage",
+      "AVENTUS BY CREED": "Aventus",
+      "DOLCE & GABANNA": "Dolce & Gabbana Pour Homme",
+      "AQUA DI GIO": "Acqua di Gio",
+      "ACQUA DI GIO PROFUNDO": "Acqua di Gio Profondo",
+      "INFINITY M": "Hugo Boss",
+      "BOSS BOTTLE UNLIMITED": "Boss Bottled Unlimited",
+      "LE MALE JPG": "Le Male",
+      "SCANDAL ABSOLUT": "Scandal Absolu",
+      "ONE MILLION": "1 Million",
+      "ONE MILLION ELIXIR": "1 Million Elixir",
+      "ONE MILLION LUCKY": "1 Million Lucky",
+      "COSTA AZZURA": "Costa Azzurra",
+      "TRIBECCA": "Tribeca",
+      "BLEECKER ST": "Bleecker Street",
+      "OUD ZAFRON": "Oud Saffron",
+      "OMNIA CRISTAL": "Omnia Crystalline",
+      "CHANEL N° 5": "No 5",
+      "JADORE": "J'adore",
+      "DIAMANTES BLANCOS": "White Diamonds",
+      "L INTERDIT": "L'Interdit",
+      "L EAU D ISSEY": "L'Eau d'Issey",
+      "9 P.M": "9 PM",
+      "9 P.M NIGHT OUT": "9 PM Night Out",
+      "9 P.M ELIXIR": "9 PM Elixir",
+      "9 P.M REBEL": "9 PM Rebel",
+      "9 A.M": "9 AM",
+      "9 A.M DIVE": "9 AM Dive",
+      "FARAOH RAMSES": "Pharaoh Ramses",
+      "GUETTO": "Guetto"
+    };
+
+    const NON_PERFUME_KEYWORDS = [
+      "deodorant", "desodorante", "deo ", "stick", "roll on", "roll-on",
+      "shower gel", "gel douche", "gel de ducha", "body wash", "bath gel",
+      "body lotion", "lait corps", "locion corporal", "crema", "cream",
+      "after shave", "aftershave", "after-shave", "balm", "balsamo",
+      "shampoo", "champu", "soap", "jabon", "candle", "vela",
+      "gift set", "coffret", "cofre", "estuche", "set ", "4x25", "3x", "2x",
+      "duo", "hair mist", "bruma capilar", "decant", "sample", "muestra", "vial"
+    ];
+
+    const FLANKER_WORDS = new Set([
+      "elixir", "extrait", "intense", "absolu", "absolut", "absolue", "extreme",
+      "qahwa", "dukhan", "blush", "legere", "velvet", "flame", "energy", "victory",
+      "platinum", "lucky", "royal", "royale", "prive", "privee", "noir", "black",
+      "white", "blanc", "gold", "silver", "blue", "bleu", "red", "rouge", "pink",
+      "coral", "crystal", "crystalline", "amethyst", "amethyste", "sublime", "honor",
+      "rebel", "dive", "night", "bourbon", "zanzibar", "unlimited", "sport", "fraiche",
+      "tendre", "profumo", "profondo", "magnetic", "sparkling", "natural", "elegant",
+      "carbon", "dubai", "sillage", "untold", "precieux", "spectra", "candee", "bahamas",
+      "mango", "chocolat", "chocolate", "cherry", "candy", "paradise", "garden", "heroes",
+      "sexy", "vip", "forever", "myrrh", "green", "ivory", "purple", "pear", "bubble",
+      "summer", "winter", "collector", "glacier", "cobalt", "exclusif", "very",
+      "splendide", "marine", "ice", "shadow", "dark", "wild", "intensement", "l'elixir"
+    ]);
+
+    const STOP_WORDS = new Set([
+      "de", "du", "la", "le", "les", "el", "en", "by", "for", "pour", "of", "the",
+      "and", "et", "in", "a", "eau", "parfum", "toilette", "edp", "edt", "perfume",
+      "fragancia", "fragrance", "spray", "vaporisateur", "ml", "oz", "fl", "natural", "cologne"
+    ]);
+
+    function normalizeText(str) {
+      return String(str || "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase()
+        .replace(/['’`°º]/g, " ")
+        .replace(/&/g, " ")
+        .replace(/[^a-z0-9.\s]/g, " ")
+        .replace(/\b9\s*p\.?m\.?\b/g, "9pm")
+        .replace(/\b9\s*a\.?m\.?\b/g, "9am")
+        .replace(/\bone\s+million\b/g, "1 million")
+        .replace(/\bno\.?\s*5\b/g, "n5 5")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+
+    function tokenizeSignificant(str) {
+      return normalizeText(str)
+        .split(" ")
+        .filter(t => t && !STOP_WORDS.has(t) && (t.length >= 2 || /^\d+$/.test(t) || t === "y" || t === "k"));
+    }
+
+    function levenshtein(a, b) {
+      if (a === b) return 0;
+      if (!a.length) return b.length;
+      if (!b.length) return a.length;
+      const dp = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+      for (let j = 1; j <= b.length; j++) dp[0][j] = j;
+      for (let i = 1; i <= a.length; i++) {
+        for (let j = 1; j <= b.length; j++) {
+          const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+          dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost);
+        }
+      }
+      return dp[a.length][b.length];
+    }
+
+    function tokenMatchesList(token, targetTokens) {
+      for (const t of targetTokens) {
+        if (t === token) return true;
+        if (token.length >= 4 && t.length >= 4) {
+          if (t.startsWith(token) || token.startsWith(t)) return true;
+          if (Math.abs(t.length - token.length) <= 1 && levenshtein(token, t) <= 1) return true;
+        }
+      }
+      return false;
+    }
+
+    function hasSameNameOtherGender(item) {
+      return catalog.some(other =>
+        other.id !== item.id &&
+        other.house === item.house &&
+        other.name === item.name &&
+        other.gender !== item.gender
+      );
+    }
+
+    function buildPerfumeSearchSpec(item) {
+      const cleanHouse = item.house === "RALPH LAURENT"
+        ? "Ralph Lauren"
+        : item.house === "DOLCE & GABANNA"
+          ? "Dolce & Gabbana"
+          : item.house === "MONT BLANC"
+            ? "Montblanc"
+            : item.house;
+
+      const cleanName = CATALOG_QUERY_FIXES[item.name] || item.name;
+      const normHouse = normalizeText(cleanHouse);
+      const normName = normalizeText(cleanName);
+      const nameAlreadyHasHouse = normName.includes(normHouse) || normHouse.split(" ").every(w => w.length > 2 && normName.includes(w));
+
+      const baseQuery = nameAlreadyHasHouse ? cleanName : `${cleanHouse} ${cleanName}`;
+      const genderHint = hasSameNameOtherGender(item)
+        ? (item.gender === "M" ? " pour homme" : item.gender === "F" ? " pour femme" : "")
+        : "";
+
+      const brandAliases = (BRAND_ALIASES[item.house] || [cleanHouse]).map(normalizeText);
+      const houseTokens = tokenizeSignificant(cleanHouse);
+      const nameTokensRaw = tokenizeSignificant(cleanName);
+      const nameTokens = nameTokensRaw.filter(t => !houseTokens.includes(t));
+      const requiredTokens = nameTokens.length > 0 ? nameTokens : nameTokensRaw;
+
+      const allowedFlankers = new Set(
+        [...tokenizeSignificant(cleanName), ...tokenizeSignificant(item.name), ...houseTokens]
+      );
+
+      return {
+        cleanHouse,
+        cleanName,
+        baseQuery: `${baseQuery}${genderHint}`.trim(),
+        altQuery: `${cleanHouse} ${cleanName}`.trim(),
+        whiteBgQuery: `"${cleanHouse}" "${cleanName}"${genderHint} perfume bottle white background`,
+        brandAliases,
+        requiredTokens,
+        allowedFlankers
+      };
+    }
+
+    function scorePerfumeCandidate(item, candidate, spec) {
+      const titleRaw = candidate.title || "";
+      const brandRaw = candidate.brand || "";
+      const categoriesRaw = candidate.categories || "";
+      const combined = normalizeText(`${brandRaw} ${titleRaw}`);
+      const fullMeta = normalizeText(`${brandRaw} ${titleRaw} ${categoriesRaw}`);
+
+      if (!combined) return { accepted: false, score: 0, reason: "sin-titulo" };
+
+      const allowBodyMist = item.house === "VICTORIA'S SECRET";
+      for (const bad of NON_PERFUME_KEYWORDS) {
+        if (fullMeta.includes(bad)) {
+          return { accepted: false, score: 0, reason: `no-perfume:${bad}` };
+        }
+      }
+      if (!allowBodyMist && (fullMeta.includes("body mist") || fullMeta.includes("brume corporelle"))) {
+        return { accepted: false, score: 0, reason: "body-mist" };
+      }
+
+      const brandMatched = spec.brandAliases.some(alias => {
+        if (!alias) return false;
+        if (combined.includes(alias)) return true;
+        const aliasTokens = tokenizeSignificant(alias);
+        return aliasTokens.length > 0 && aliasTokens.every(t => tokenMatchesList(t, tokenizeSignificant(combined)));
+      });
+      if (!brandMatched) {
+        return { accepted: false, score: 0, reason: "marca-no-coincide" };
+      }
+
+      const candTokens = tokenizeSignificant(combined);
+      let matchedCount = 0;
+      for (const req of spec.requiredTokens) {
+        if (tokenMatchesList(req, candTokens)) matchedCount++;
+      }
+      const coverage = spec.requiredTokens.length > 0 ? matchedCount / spec.requiredTokens.length : 1;
+      const minCoverage = spec.requiredTokens.length <= 2 ? 1.0 : 0.8;
+      if (coverage < minCoverage) {
+        return { accepted: false, score: 0, reason: `nombre-incompleto:${matchedCount}/${spec.requiredTokens.length}` };
+      }
+
+      const titleTokens = tokenizeSignificant(titleRaw);
+      for (const t of titleTokens) {
+        if (FLANKER_WORDS.has(t) && !spec.allowedFlankers.has(t)) {
+          return { accepted: false, score: 0, reason: `flanker-extra:${t}` };
+        }
+      }
+
+      if (item.gender === "M") {
+        const hasFem = /\b(pour femme|for women|for her|femme|woman|women|mujer|dama)\b/.test(combined);
+        const hasMasc = /\b(pour homme|for men|for him|homme|man|men|hombre|caballero|erkek)\b/.test(combined);
+        if (hasFem && !hasMasc) return { accepted: false, score: 0, reason: "genero-opuesto-F" };
+      } else if (item.gender === "F") {
+        const hasMasc = /\b(pour homme|for men|for him|homme|man|men|hombre|caballero|erkek)\b/.test(combined);
+        const hasFem = /\b(pour femme|for women|for her|femme|woman|women|mujer|dama)\b/.test(combined);
+        if (hasMasc && !hasFem) return { accepted: false, score: 0, reason: "genero-opuesto-M" };
+      }
+
+      let score = 60 + Math.round(coverage * 30);
+      if (/\b(eau de parfum|eau de toilette|edp|edt|parfum|perfume|extrait)\b/.test(fullMeta)) score += 10;
+      if (item.gender === "M" && /\b(pour homme|for men|men|homme)\b/.test(combined)) score += 8;
+      if (item.gender === "F" && /\b(pour femme|for women|women|femme)\b/.test(combined)) score += 8;
+      if (titleTokens.length <= spec.requiredTokens.length + 5) score += 6;
+
+      return { accepted: true, score, reason: "ok" };
+    }
+
+    function verifyWhiteBackground(imageUrl) {
+      return new Promise(resolve => {
+        if (!imageUrl) {
+          resolve({ isWhiteBg: false, borderWhiteRatio: 0, cornerWhiteRatio: 0, corsBlocked: false });
+          return;
+        }
+        const img = new Image();
+        img.crossOrigin = "anonymous";
+        let settled = false;
+        const done = res => {
+          if (settled) return;
+          settled = true;
+          clearTimeout(timer);
+          resolve(res);
+        };
+        const timer = setTimeout(() => {
+          done({ isWhiteBg: false, borderWhiteRatio: 0, cornerWhiteRatio: 0, corsBlocked: false, timedOut: true });
+        }, 7000);
+
+        img.onload = () => {
+          const w = img.naturalWidth;
+          const h = img.naturalHeight;
+          const aspect = w / Math.max(1, h);
+          if (w < 120 || h < 120 || aspect < 0.35 || aspect > 2.4) {
+            done({ isWhiteBg: false, borderWhiteRatio: 0, cornerWhiteRatio: 0, corsBlocked: false, badSize: true });
+            return;
+          }
+          try {
+            const size = 72;
+            const canvas = document.createElement("canvas");
+            canvas.width = size;
+            canvas.height = size;
+            const ctx = canvas.getContext("2d", { willReadFrequently: true });
+            ctx.clearRect(0, 0, size, size);
+            ctx.drawImage(img, 0, 0, size, size);
+            const data = ctx.getImageData(0, 0, size, size).data;
+
+            const isWhitePixel = (x, y) => {
+              const i = (y * size + x) * 4;
+              const r = data[i], g = data[i + 1], b = data[i + 2], a = data[i + 3];
+              if (a < 35) return true;
+              const maxC = Math.max(r, g, b);
+              const minC = Math.min(r, g, b);
+              return r >= 225 && g >= 225 && b >= 225 && (maxC - minC) <= 24;
+            };
+
+            let borderTotal = 0, borderWhite = 0;
+            for (let y = 0; y < size; y++) {
+              for (let x = 0; x < size; x++) {
+                if (x < 3 || x >= size - 3 || y < 3 || y >= size - 3) {
+                  borderTotal++;
+                  if (isWhitePixel(x, y)) borderWhite++;
+                }
+              }
+            }
+
+            let cornerTotal = 0, cornerWhite = 0;
+            const corners = [[0, 0], [size - 6, 0], [0, size - 6], [size - 6, size - 6]];
+            for (const [cx, cy] of corners) {
+              for (let dy = 0; dy < 6; dy++) {
+                for (let dx = 0; dx < 6; dx++) {
+                  cornerTotal++;
+                  if (isWhitePixel(cx + dx, cy + dy)) cornerWhite++;
+                }
+              }
+            }
+
+            let centerTotal = 0, centerNonWhite = 0;
+            for (let y = 18; y < size - 18; y++) {
+              for (let x = 18; x < size - 18; x++) {
+                centerTotal++;
+                if (!isWhitePixel(x, y)) centerNonWhite++;
+              }
+            }
+
+            const borderWhiteRatio = borderWhite / Math.max(1, borderTotal);
+            const cornerWhiteRatio = cornerWhite / Math.max(1, cornerTotal);
+            const centerContentRatio = centerNonWhite / Math.max(1, centerTotal);
+            const isWhiteBg = borderWhiteRatio >= 0.72 && cornerWhiteRatio >= 0.75 && centerContentRatio >= 0.06;
+
+            done({
+              isWhiteBg,
+              borderWhiteRatio,
+              cornerWhiteRatio,
+              centerContentRatio,
+              corsBlocked: false,
+              width: w,
+              height: h
+            });
+          } catch (_) {
+            done({ isWhiteBg: false, borderWhiteRatio: 0, cornerWhiteRatio: 0, corsBlocked: true, width: w, height: h });
+          }
+        };
+
+        img.onerror = () => {
+          done({ isWhiteBg: false, borderWhiteRatio: 0, cornerWhiteRatio: 0, corsBlocked: false, loadError: true });
+        };
+
+        img.src = imageUrl;
+      });
+    }
+
+    async function searchGoogleCseWhiteBg(item, spec) {
+      if (!searchConfig?.apiKey || !searchConfig?.cx) return null;
+      try {
+        const url = `https://www.googleapis.com/customsearch/v1?key=${encodeURIComponent(searchConfig.apiKey)}&cx=${encodeURIComponent(searchConfig.cx)}&searchType=image&imgDominantColor=white&imgType=photo&num=8&q=${encodeURIComponent(spec.whiteBgQuery)}`;
+        const res = await fetch(url);
+        if (!res.ok) return null;
+        const data = await res.json();
+        const items = data?.items || [];
+        const scored = items
+          .map(it => {
+            const evalRes = scorePerfumeCandidate(item, {
+              title: `${it.title || ""} ${it.snippet || ""}`,
+              brand: it.displayLink || "",
+              categories: ""
+            }, spec);
+            return { it, evalRes };
+          })
+          .filter(x => x.evalRes.accepted && x.it.link)
+          .sort((a, b) => b.evalRes.score - a.evalRes.score);
+
+        let corsFallback = null;
+        for (const cand of scored.slice(0, 6)) {
+          const bg = await verifyWhiteBackground(cand.it.link);
+          if (bg.isWhiteBg) {
+            return {
+              url: cand.it.link,
+              source: "Google (Fondo blanco verificado)",
+              whiteRatio: Math.round(bg.borderWhiteRatio * 100),
+              matchedTitle: cand.it.title
+            };
+          }
+          if (bg.corsBlocked && !corsFallback) {
+            corsFallback = {
+              url: cand.it.link,
+              source: "Google (Filtro fondo blanco)",
+              whiteRatio: null,
+              matchedTitle: cand.it.title
+            };
+          }
+        }
+        return corsFallback;
+      } catch (_) {
+        return null;
+      }
+    }
+
+    async function searchOpenBeautyFactsWhiteBg(item, spec) {
+      const queries = [spec.baseQuery];
+      if (spec.altQuery !== spec.baseQuery) queries.push(spec.altQuery);
+
+      const seenUrls = new Set();
+      const candidates = [];
+
+      for (const q of queries) {
+        try {
+          const obfUrl = `https://world.openbeautyfacts.org/cgi/search.pl?search_terms=${encodeURIComponent(q)}&search_simple=1&action=process&json=1&page_size=20&fields=product_name,brands,categories,image_front_url,image_url`;
+          const obfRes = await fetch(obfUrl);
+          if (!obfRes.ok) continue;
+          const obfData = await obfRes.json();
+          for (const p of (obfData?.products || [])) {
+            const imgUrl = p.image_front_url || p.image_url;
+            if (!imgUrl || seenUrls.has(imgUrl)) continue;
+            seenUrls.add(imgUrl);
+            const evalRes = scorePerfumeCandidate(item, {
+              title: p.product_name || "",
+              brand: p.brands || "",
+              categories: p.categories || ""
+            }, spec);
+            if (evalRes.accepted) {
+              candidates.push({
+                url: imgUrl,
+                score: evalRes.score,
+                title: `${p.brands ? p.brands + " - " : ""}${p.product_name || ""}`
+              });
+            }
+          }
+        } catch (_) { }
+        if (candidates.length >= 6) break;
+      }
+
+      candidates.sort((a, b) => b.score - a.score);
+
+      for (const cand of candidates.slice(0, 8)) {
+        const bg = await verifyWhiteBackground(cand.url);
+        if (bg.isWhiteBg) {
+          return {
+            url: cand.url,
+            source: "OpenBeautyFacts (Fondo blanco verificado)",
+            whiteRatio: Math.round(bg.borderWhiteRatio * 100),
+            matchedTitle: cand.title
+          };
+        }
+      }
+      return null;
+    }
+
+    async function searchWikimediaWhiteBg(item, spec) {
+      try {
+        const wmUrl = `https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srsearch=${encodeURIComponent(`${spec.baseQuery} perfume`)}&srlimit=8&format=json&origin=*`;
+        const wmRes = await fetch(wmUrl);
+        if (!wmRes.ok) return null;
+        const wmData = await wmRes.json();
+        const hits = wmData?.query?.search || [];
+
+        const matchedTitles = hits
+          .filter(h => /\.(jpg|jpeg|png|webp)$/i.test(h.title))
+          .map(h => {
+            const cleanTitle = h.title.replace(/^File:/i, "").replace(/\.[^.]+$/, "").replace(/[_-]+/g, " ");
+            const evalRes = scorePerfumeCandidate(item, {
+              title: cleanTitle,
+              brand: "",
+              categories: h.snippet || ""
+            }, spec);
+            return { title: h.title, cleanTitle, evalRes };
+          })
+          .filter(x => x.evalRes.accepted)
+          .sort((a, b) => b.evalRes.score - a.evalRes.score);
+
+        for (const h of matchedTitles.slice(0, 5)) {
+          const infoUrl = `https://commons.wikimedia.org/w/api.php?action=query&titles=${encodeURIComponent(h.title)}&prop=imageinfo&iiprop=url&iiurlwidth=500&format=json&origin=*`;
+          const infoRes = await fetch(infoUrl);
+          if (!infoRes.ok) continue;
+          const infoData = await infoRes.json();
+          const pages = Object.values(infoData?.query?.pages || {});
+          const imgUrl = pages[0]?.imageinfo?.[0]?.thumburl || pages[0]?.imageinfo?.[0]?.url;
+          if (!imgUrl) continue;
+          const bg = await verifyWhiteBackground(imgUrl);
+          if (bg.isWhiteBg) {
+            return {
+              url: imgUrl,
+              source: "Wikimedia Commons (Fondo blanco verificado)",
+              whiteRatio: Math.round(bg.borderWhiteRatio * 100),
+              matchedTitle: h.cleanTitle
+            };
+          }
+        }
+      } catch (_) { }
+      return null;
+    }
+
+    async function searchWikipediaWhiteBg(item, spec) {
+      for (const lang of ["en", "es"]) {
+        try {
+          const wikiUrl = `https://${lang}.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=${encodeURIComponent(`${spec.baseQuery} perfume`)}&gsrlimit=4&prop=pageimages&piprop=thumbnail&pithumbsize=500&format=json&origin=*`;
+          const res = await fetch(wikiUrl);
+          if (!res.ok) continue;
+          const data = await res.json();
+          const pages = Object.values(data?.query?.pages || {});
+          for (const page of pages) {
+            const imgUrl = page?.thumbnail?.source;
+            if (!imgUrl) continue;
+            const evalRes = scorePerfumeCandidate(item, {
+              title: page.title || "",
+              brand: "",
+              categories: "perfume"
+            }, spec);
+            if (!evalRes.accepted) continue;
+            const bg = await verifyWhiteBackground(imgUrl);
+            if (bg.isWhiteBg) {
+              return {
+                url: imgUrl,
+                source: "Wikipedia (Fondo blanco verificado)",
+                whiteRatio: Math.round(bg.borderWhiteRatio * 100),
+                matchedTitle: page.title
+              };
+            }
+          }
+        } catch (_) { }
+      }
+      return null;
+    }
+
+    async function searchPerfumeWhiteBgImage(item) {
+      const spec = buildPerfumeSearchSpec(item);
+
+      const fromGoogle = await searchGoogleCseWhiteBg(item, spec);
+      if (fromGoogle) return fromGoogle;
+
+      const fromObf = await searchOpenBeautyFactsWhiteBg(item, spec);
+      if (fromObf) return fromObf;
+
+      const fromWm = await searchWikimediaWhiteBg(item, spec);
+      if (fromWm) return fromWm;
+
+      const fromWiki = await searchWikipediaWhiteBg(item, spec);
+      if (fromWiki) return fromWiki;
+
+      return null;
+    }
+
+    function getAutoCacheEntry(id) {
+      const val = autoPhotoCache[id];
+      if (!val) return null;
+      if (typeof val === "string") return { url: val, source: "auto", whiteRatio: null };
+      return val;
+    }
+
+    function slugifyAssetName(str) {
+      return String(str || "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "");
+    }
+
+    function getLocalAssetPath(item) {
+      const manifest = window.LOCAL_PERFUME_IMAGES || {};
+      if (manifest[String(item.id)]) return manifest[String(item.id)];
+      return null;
+    }
+
+    function getResolvedPhoto(item) {
+      if (customPhotos[item.id]) {
+        return { url: customPhotos[item.id], source: "custom", label: "Foto personalizada" };
+      }
+      const localPath = getLocalAssetPath(item);
+      if (localPath) {
+        return { url: localPath, source: "local", label: "Imagen local · Fondo blanco" };
+      }
+      if (Object.prototype.hasOwnProperty.call(autoPhotoCache, item.id)) {
+        const entry = getAutoCacheEntry(item.id);
+        if (entry && entry.url) {
+          return {
+            url: entry.url,
+            source: "auto",
+            whiteRatio: entry.whiteRatio,
+            label: entry.whiteRatio
+              ? `Fondo blanco verificado (${entry.whiteRatio}%)`
+              : (entry.source || "Verificada")
+          };
+        }
+      }
+      return { url: null, source: "not_found" };
+    }
+
+    function enqueuePhotoFetch(item, highPriority = false) {
+      if (customPhotos[item.id] || getLocalAssetPath(item) || Object.prototype.hasOwnProperty.call(autoPhotoCache, item.id)) return;
+      if (inFlightPhotoIds.has(item.id)) return;
+      const existingIdx = photoQueue.findIndex(q => q.id === item.id);
+      if (existingIdx >= 0) {
+        if (highPriority && existingIdx > 0) {
+          photoQueue.splice(existingIdx, 1);
+          photoQueue.unshift(item);
+        }
+        return;
+      }
+      if (highPriority) {
+        photoQueue.unshift(item);
+      } else {
+        photoQueue.push(item);
+      }
+      pumpPhotoQueue();
+    }
+
+    function pumpPhotoQueue() {
+      while (activeWorkers < MAX_WORKERS && photoQueue.length > 0) {
+        const item = photoQueue.shift();
+        if (customPhotos[item.id] || getLocalAssetPath(item) || Object.prototype.hasOwnProperty.call(autoPhotoCache, item.id)) continue;
+        inFlightPhotoIds.add(item.id);
+        activeWorkers++;
+        searchPerfumeWhiteBgImage(item)
+          .then(result => {
+            autoPhotoCache[item.id] = result || { url: "", checkedAt: Date.now() };
+            try {
+              localStorage.setItem(STORAGE_AUTO_CACHE, JSON.stringify(autoPhotoCache));
+            } catch (_) { }
+            updateCardPhotoDOM(item.id, result ? result.url : null);
+            updateStats();
+          })
+          .finally(() => {
+            inFlightPhotoIds.delete(item.id);
+            activeWorkers--;
+            pumpPhotoQueue();
+          });
+      }
+    }
+
+    function updateCardPhotoDOM(id, url) {
+      const stage = document.getElementById(`photo-stage-${id}`);
+      if (!stage) return;
+      const item = catalog.find(p => p.id === id);
+      if (!item) return;
+
+      const existingImg = stage.querySelector("img");
+      const statusEl = stage.querySelector(".photo-status");
+      if (url) {
+        if (statusEl) statusEl.remove();
+        let img = existingImg;
+        if (!img) {
+          img = document.createElement("img");
+          stage.appendChild(img);
+        }
+        img.src = url;
+        img.alt = `${item.house} - ${item.name}`;
+        img.loading = "lazy";
+        img.onerror = () => {
+          img.remove();
+          renderMissingPhotoBadge(stage, item);
+        };
+      } else {
+        if (existingImg) existingImg.remove();
+        renderMissingPhotoBadge(stage, item);
+      }
+    }
+
+    function renderMissingPhotoBadge(stage, item) {
+      if (stage.querySelector(".photo-status")) return;
+      const div = document.createElement("div");
+      div.className = "photo-status";
+      div.innerHTML = `<img src="assets/logo-shine-mark.png" alt="Shine" style="width:42px; height:42px; opacity:0.45;" /><span>Imagen próximamente</span>`;
+      stage.appendChild(div);
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById("catalogGrid");
+      const emptyState = document.getElementById("emptyState");
+      const filtered = getFilteredCatalog();
+
+      document.getElementById("visibleCount").textContent = filtered.length;
+      document.getElementById("totalCount").textContent = catalog.length;
+
+      if (cardPhotoObserver) {
+        cardPhotoObserver.disconnect();
+        cardPhotoObserver = null;
+      }
+
+      if (filtered.length === 0) {
+        grid.innerHTML = "";
+        emptyState.style.display = "block";
+        return;
+      }
+
+      emptyState.style.display = "none";
+      grid.innerHTML = "";
+
+      if ("IntersectionObserver" in window) {
+        cardPhotoObserver = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            const id = Number(entry.target.dataset.perfumeId);
+            const item = catalog.find(p => p.id === id);
+            if (item) enqueuePhotoFetch(item, true);
+            cardPhotoObserver.unobserve(entry.target);
+          });
+        }, { rootMargin: "320px 0px" });
+      }
+
+      filtered.forEach(item => {
+        const isSelected = selectedIds.includes(item.id);
+        const resolved = getResolvedPhoto(item);
+        const genderLabel = formatGenderLabel(item.gender);
+        const notes = getPerfumeNotes(item);
+        const notesHtml = notes
+          ? `<div class="card-notes">
+              ${notes.top?.length ? `<div class="note-row"><span class="note-label">Salida:</span>${notes.top.join(", ")}</div>` : ""}
+              ${notes.heart?.length ? `<div class="note-row"><span class="note-label">Corazón:</span>${notes.heart.join(", ")}</div>` : ""}
+              ${notes.base?.length ? `<div class="note-row"><span class="note-label">Fondo:</span>${notes.base.join(", ")}</div>` : ""}
+            </div>`
+          : "";
+
+        const card = document.createElement("article");
+        card.className = "perfume-card";
+        card.dataset.perfumeId = String(item.id);
+
+        card.innerHTML = `
+          <div id="photo-stage-${item.id}" class="photo-stage" onclick="openDetailModal(${item.id})">
+            <span class="gender-badge gender-${item.gender.replace("/", "")}">${genderLabel}</span>
+            ${resolved.url
+            ? `<img src="${resolved.url}" alt="${item.house} - ${item.name}" loading="lazy" onerror="this.remove(); renderMissingPhotoBadge(document.getElementById('photo-stage-${item.id}'), catalog.find(x=>x.id===${item.id}))" />`
+            : `<div class="photo-status"><img src="assets/logo-shine-mark.png" alt="Shine" style="width:42px; height:42px; opacity:0.45;" /><span>Imagen próximamente</span></div>`
+          }
+          </div>
+          <div class="card-body">
+            <div class="card-house">${item.house}</div>
+            <div class="card-name" onclick="openDetailModal(${item.id})">${item.name}</div>
+            <span class="card-family">${item.family}</span>
+            ${notesHtml}
+            <div class="card-actions">
+              <button class="btn-card-select ${isSelected ? "selected" : ""}" type="button" onclick="toggleSelect(${item.id})">
+                <i class="fa-solid ${isSelected ? "fa-check" : "fa-plus"}"></i>
+                ${isSelected ? "Seleccionado" : "Seleccionar"}
+              </button>
+              <button class="btn-card-wa" type="button" title="Consultar por WhatsApp" onclick="askSingleWhatsApp(${item.id})">
+                <i class="fa-brands fa-whatsapp"></i>
+              </button>
+            </div>
+          </div>
+        `;
+
+        grid.appendChild(card);
+
+        if (resolved.source === "pending") {
+          if (cardPhotoObserver) {
+            cardPhotoObserver.observe(card);
+          } else {
+            enqueuePhotoFetch(item);
+          }
+        }
+      });
+
+      updateStats();
+    }
+
+    function updateStats() {
+      const loadedEl = document.getElementById("loadedPhotosCount");
+      const customEl = document.getElementById("customPhotosCount");
+      if (loadedEl) loadedEl.textContent = catalog.filter(item => Boolean(getResolvedPhoto(item).url)).length;
+      if (customEl) customEl.textContent = Object.keys(customPhotos).length;
+      document.getElementById("cartCountBadge").textContent = selectedIds.length;
+    }
+
+    function rescanAutoPhotos() {
+      photoQueue.length = 0;
+      autoPhotoCache = {};
+      localStorage.removeItem(STORAGE_AUTO_CACHE);
+      const missing = catalog.filter(item => !customPhotos[item.id] && !getLocalAssetPath(item));
+      if (missing.length === 0) {
+        showToast("Todas las fragancias ya tienen imagen local en assets/.");
+        return;
+      }
+      missing.forEach(item => enqueuePhotoFetch(item));
+      renderCatalog();
+      showToast(`Buscando ${missing.length} fotos faltantes en fondo blanco...`);
+    }
+
+    function openSearchConfigModal() {
+      document.getElementById("googleApiKeyInput").value = searchConfig.apiKey || "";
+      document.getElementById("googleCxInput").value = searchConfig.cx || "";
+      document.getElementById("searchConfigModal").classList.add("open");
+    }
+
+    function saveSearchConfig() {
+      const apiKey = document.getElementById("googleApiKeyInput").value.trim();
+      const cx = document.getElementById("googleCxInput").value.trim();
+      if (apiKey && cx) {
+        searchConfig = { apiKey, cx };
+        localStorage.setItem(STORAGE_SEARCH_CONFIG, JSON.stringify(searchConfig));
+        closeModal("searchConfigModal");
+        rescanAutoPhotos();
+        showToast("API configurada. Buscando fotos en fondo blanco...");
+      } else {
+        showToast("Ingresa tanto la API Key como el Search Engine ID (cx).");
+      }
+    }
+
+    function clearSearchConfig() {
+      searchConfig = {};
+      localStorage.removeItem(STORAGE_SEARCH_CONFIG);
+      document.getElementById("googleApiKeyInput").value = "";
+      document.getElementById("googleCxInput").value = "";
+      closeModal("searchConfigModal");
+      showToast("Claves de Google eliminadas.");
+    }
+
+    function setGender(g, btn) {
+      activeGender = g;
+      document.querySelectorAll("#genderPills .pill-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderCatalog();
+    }
+
+    function setFamily(f, btn) {
+      activeFamily = f;
+      document.querySelectorAll("#familyPills .pill-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderCatalog();
+    }
+
+    function clearSearch() {
+      const input = document.getElementById("searchInput");
+      input.value = "";
+      document.getElementById("clearSearchBtn").classList.remove("visible");
+      renderCatalog();
+    }
+
+    function resetAllFilters() {
+      activeGender = "ALL";
+      activeFamily = "ALL";
+      document.getElementById("searchInput").value = "";
+      document.getElementById("clearSearchBtn").classList.remove("visible");
+      document.getElementById("houseSelect").value = "ALL";
+      document.getElementById("sortSelect").value = "default";
+      document.querySelectorAll("#genderPills .pill-btn").forEach((b, i) => b.classList.toggle("active", i === 0));
+      document.querySelectorAll("#familyPills .pill-btn").forEach((b, i) => b.classList.toggle("active", i === 0));
+      renderCatalog();
+    }
+
+    function toggleSelect(id) {
+      const idx = selectedIds.indexOf(id);
+      if (idx >= 0) {
+        selectedIds.splice(idx, 1);
+      } else {
+        selectedIds.push(id);
+      }
+      localStorage.setItem(STORAGE_CART, JSON.stringify(selectedIds));
+      renderCatalog();
+    }
+
+    function askSingleWhatsApp(id) {
+      const item = catalog.find(p => p.id === id);
+      if (!item) return;
+      const msg = `Hola Shine Fragancias, me interesa consultar disponibilidad y precios de: *${item.name}* (${item.house} · ${formatGenderLabel(item.gender)} · ${item.family}).`;
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+    }
+
+    function openDetailModal(id) {
+      const item = catalog.find(p => p.id === id);
+      if (!item) return;
+      const resolved = getResolvedPhoto(item);
+      const isSelected = selectedIds.includes(item.id);
+      const notes = getPerfumeNotes(item);
+
+      document.getElementById("detailHouse").textContent = item.house;
+      document.getElementById("detailName").textContent = item.name;
+      document.getElementById("detailGender").textContent = `Género: ${formatGenderLabel(item.gender)}`;
+      document.getElementById("detailFamily").textContent = `Familia: ${item.family}`;
+
+      const notesWrap = document.getElementById("detailNotesWrap");
+      if (notes && (notes.top?.length || notes.heart?.length || notes.base?.length)) {
+        const renderGroup = (label, arr) => arr?.length
+          ? `<div class="detail-note-group">
+              <div class="detail-note-heading">${label}</div>
+              <div class="detail-note-chips">${arr.map(n => `<span class="detail-note-chip">${n}</span>`).join("")}</div>
+            </div>`
+          : "";
+        notesWrap.innerHTML = `
+          <div class="detail-notes-title"><i class="fa-solid fa-droplet"></i> Pirámide Olfativa</div>
+          ${renderGroup("Notas de Salida", notes.top)}
+          ${renderGroup("Notas de Corazón", notes.heart)}
+          ${renderGroup("Notas de Fondo", notes.base)}
+        `;
+        notesWrap.style.display = "flex";
+      } else {
+        notesWrap.style.display = "none";
+      }
+
+      const wrap = document.getElementById("detailPhotoWrap");
+      wrap.innerHTML = resolved.url
+        ? `<img src="${resolved.url}" alt="${item.house} - ${item.name}" />`
+        : `<div class="photo-status"><img src="assets/logo-shine-mark.png" alt="Shine" style="width:48px; height:48px; opacity:0.45;" /><span>Imagen próximamente</span></div>`;
+
+      const selBtn = document.getElementById("detailSelectBtn");
+      selBtn.innerHTML = `<i class="fa-solid ${isSelected ? "fa-check" : "fa-plus"}"></i> ${isSelected ? "En mi selección" : "Agregar a selección"}`;
+      selBtn.onclick = () => {
+        toggleSelect(item.id);
+        openDetailModal(item.id);
+      };
+
+      document.getElementById("detailWaBtn").onclick = () => askSingleWhatsApp(item.id);
+      document.getElementById("detailModal").classList.add("open");
+    }
+
+    function openPhotoModal(id) {
+      const item = catalog.find(p => p.id === id);
+      if (!item) return;
+      activePhotoId = id;
+      const spec = buildPerfumeSearchSpec(item);
+      const resolved = getResolvedPhoto(item);
+      document.getElementById("photoModalTitle").textContent = `${item.house} — ${item.name}`;
+      document.getElementById("photoUrlInput").value = customPhotos[id] || resolved?.url || "";
+      const q = encodeURIComponent(spec.whiteBgQuery);
+      document.getElementById("googleImagesSearchLink").href = `https://www.google.com/search?tbm=isch&tbs=ic:specific,isc:white&q=${q}`;
+      document.getElementById("photoModal").classList.add("open");
+      previewAndCheckModalPhoto();
+    }
+
+    let modalCheckToken = 0;
+    async function previewAndCheckModalPhoto() {
+      const url = document.getElementById("photoUrlInput").value.trim();
+      const box = document.getElementById("photoCheckBox");
+      const thumb = document.getElementById("photoCheckThumb");
+      const info = document.getElementById("photoCheckInfo");
+
+      if (!url) {
+        box.style.display = "none";
+        return;
+      }
+
+      const token = ++modalCheckToken;
+      box.style.display = "flex";
+      thumb.innerHTML = `<img src="${url}" alt="Vista previa" onerror="this.remove()" />`;
+      info.className = "photo-check-info";
+      info.innerHTML = `<strong>Verificando fondo blanco...</strong>Analizando bordes de la imagen.`;
+
+      const bg = await verifyWhiteBackground(url);
+      if (token !== modalCheckToken) return;
+
+      if (bg.loadError || bg.timedOut) {
+        info.className = "photo-check-info warn";
+        info.innerHTML = `<strong>No se pudo cargar esta URL</strong>Verifica que sea el enlace directo a la imagen (JPG, PNG o WEBP).`;
+      } else if (bg.corsBlocked) {
+        info.className = "photo-check-info";
+        info.innerHTML = `<strong>Imagen cargada (revisión visual)</strong>El servidor de esta imagen no permite lectura automática de píxeles; verifica en la miniatura que tenga fondo blanco.`;
+      } else if (bg.isWhiteBg) {
+        const pct = Math.round(bg.borderWhiteRatio * 100);
+        info.className = "photo-check-info ok";
+        info.innerHTML = `<strong>Fondo blanco verificado (${pct}%)</strong>Imagen lista para el catálogo (${bg.width}×${bg.height} px).`;
+      } else {
+        const pct = Math.round(bg.borderWhiteRatio * 100);
+        info.className = "photo-check-info warn";
+        info.innerHTML = `<strong>Fondo no blanco detectado (${pct}% blanco)</strong>Te recomendamos elegir otra foto de la botella en fondo blanco puro.`;
+      }
+    }
+
+    function saveSingleCustomPhoto() {
+      if (!activePhotoId) return;
+      const url = document.getElementById("photoUrlInput").value.trim();
+      if (!url) {
+        delete customPhotos[activePhotoId];
+      } else {
+        customPhotos[activePhotoId] = url;
+      }
+      localStorage.setItem(STORAGE_CUSTOM_PHOTOS, JSON.stringify(customPhotos));
+      closeModal("photoModal");
+      renderCatalog();
+      showToast("Foto actualizada para esta fragancia.");
+    }
+
+    function clearSingleCustomPhoto() {
+      if (!activePhotoId) return;
+      const targetId = activePhotoId;
+      delete customPhotos[targetId];
+      delete autoPhotoCache[targetId];
+      localStorage.setItem(STORAGE_CUSTOM_PHOTOS, JSON.stringify(customPhotos));
+      localStorage.setItem(STORAGE_AUTO_CACHE, JSON.stringify(autoPhotoCache));
+      closeModal("photoModal");
+      renderCatalog();
+      const item = catalog.find(p => p.id === targetId);
+      if (item) enqueuePhotoFetch(item, true);
+      showToast("Buscando imagen exacta en fondo blanco...");
+    }
+
+    function openCartModal() {
+      const container = document.getElementById("selectedListContainer");
+      const items = selectedIds.map(id => catalog.find(p => p.id === id)).filter(Boolean);
+
+      if (items.length === 0) {
+        container.innerHTML = `<p style="color:var(--text-muted); font-size:0.86rem; text-align:center; padding:18px 0;">Aún no has seleccionado fragancias en tu lista.</p>`;
+      } else {
+        container.innerHTML = items.map(it => `
+          <div class="selected-item">
+            <div>
+              <strong>${it.name}</strong>
+              <div style="font-size:0.75rem; color:var(--text-muted);">${it.house} · ${it.family}</div>
+            </div>
+            <button class="remove-item-btn" type="button" onclick="toggleSelect(${it.id}); openCartModal();" title="Quitar">
+              <i class="fa-solid fa-trash"></i>
+            </button>
+          </div>
+        `).join("");
+      }
+      document.getElementById("cartModal").classList.add("open");
+    }
+
+    function buildSelectionMessage() {
+      const items = selectedIds.map(id => catalog.find(p => p.id === id)).filter(Boolean);
+      if (items.length === 0) return "";
+      const lines = items.map((it, idx) => `${idx + 1}. *${it.name}* (${it.house})`);
+      return `Hola Shine Fragancias, quiero cotizar estas fragancias:\n${lines.join("\n")}`;
+    }
+
+    function copySelectionText() {
+      const text = buildSelectionMessage();
+      if (!text) {
+        showToast("Selecciona al menos una fragancia primero.");
+        return;
+      }
+      navigator.clipboard.writeText(text).then(() => showToast("Lista copiada al portapapeles."));
+    }
+
+    function sendSelectionWhatsApp() {
+      const text = buildSelectionMessage();
+      if (!text) {
+        showToast("Selecciona al menos una fragancia primero.");
+        return;
+      }
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+    }
+
+    function exportCustomPhotos() {
+      const payload = {};
+      for (const [id, url] of Object.entries(customPhotos)) {
+        const item = catalog.find(p => p.id === Number(id));
+        payload[id] = {
+          house: item?.house || "",
+          name: item?.name || "",
+          url
+        };
+      }
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "shine-fragancias-fotos-catalogo.json";
+      a.click();
+      showToast("Archivo de fotos exportado.");
+    }
+
+    function importCustomPhotos(event) {
+      const file = event.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = e => {
+        try {
+          const parsed = JSON.parse(String(e.target?.result || "{}"));
+          for (const [id, val] of Object.entries(parsed)) {
+            const url = typeof val === "string" ? val : val?.url;
+            if (url) customPhotos[id] = url;
+          }
+          localStorage.setItem(STORAGE_CUSTOM_PHOTOS, JSON.stringify(customPhotos));
+          renderCatalog();
+          showToast("Fotos importadas correctamente.");
+        } catch (_) {
+          showToast("El archivo JSON no es válido.");
+        }
+      };
+      reader.readAsText(file);
+      event.target.value = "";
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove("open");
+    }
+
+    function backdropClose(event, id) {
+      if (event.target.id === id) closeModal(id);
+    }
+
+    document.getElementById("searchInput").addEventListener("input", e => {
+      document.getElementById("clearSearchBtn").classList.toggle("visible", e.target.value.length > 0);
+      renderCatalog();
+    });
+
+    document.getElementById("houseSelect").addEventListener("change", renderCatalog);
+    document.getElementById("sortSelect").addEventListener("change", renderCatalog);
+
+    populateHousesSelect();
+    renderCatalog();
+  </script>
+</body>
+
+</html>
