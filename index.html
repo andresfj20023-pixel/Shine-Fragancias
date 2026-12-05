@@ -579,7 +579,123 @@
       margin-top: auto;
       padding-top: 8px;
       display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .card-actions-row {
+      display: flex;
       gap: 8px;
+    }
+
+    .size-selector {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5px;
+    }
+
+    .size-pill {
+      padding: 5px 4px;
+      border-radius: 8px;
+      border: 1px solid rgba(75, 150, 207, 0.24);
+      background: #f5fbff;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.7rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: var(--transition);
+      text-align: center;
+    }
+
+    .size-pill:hover {
+      border-color: var(--brand-sky);
+      color: var(--brand-deep);
+    }
+
+    .size-pill.active {
+      background: linear-gradient(135deg, #57b9ea 0%, #4b96cf 100%);
+      border-color: transparent;
+      color: #ffffff;
+      box-shadow: 0 3px 10px rgba(75, 150, 207, 0.26);
+    }
+
+    .detail-size-box {
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .detail-size-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--brand-teal);
+      font-weight: 700;
+    }
+
+    .detail-size-box .size-pill {
+      padding: 8px 10px;
+      font-size: 0.8rem;
+      border-radius: 10px;
+    }
+
+    .cart-item-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 8px;
+      flex-wrap: wrap;
+    }
+
+    .cart-size-pills {
+      display: inline-flex;
+      gap: 4px;
+    }
+
+    .cart-size-pills .size-pill {
+      padding: 3px 8px;
+      font-size: 0.68rem;
+    }
+
+    .qty-stepper {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #ffffff;
+      border: 1px solid rgba(75, 150, 207, 0.24);
+      border-radius: var(--radius-pill);
+      padding: 2px 6px;
+    }
+
+    .qty-btn {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: none;
+      background: var(--bg-elevated);
+      color: var(--brand-deep);
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.76rem;
+    }
+
+    .qty-btn:hover {
+      background: var(--brand-ice);
+    }
+
+    .qty-val {
+      min-width: 18px;
+      text-align: center;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-main);
     }
 
     .btn-card-select {
@@ -1020,6 +1136,10 @@
         <span id="detailFamily" class="card-family"></span>
       </div>
       <div id="detailNotesWrap" class="detail-notes-panel" style="display:none;"></div>
+      <div class="detail-size-box">
+        <div class="detail-size-label"><i class="fa-solid fa-flask"></i> Elige el tamaño</div>
+        <div id="detailSizeSelector" class="size-selector"></div>
+      </div>
       <div style="display:flex; gap:10px; flex-wrap:wrap;">
         <button id="detailSelectBtn" class="btn-ghost" type="button" style="flex:1; justify-content:center;"></button>
         <button id="detailWaBtn" class="btn-gold" type="button" style="flex:1; justify-content:center;">
@@ -1555,10 +1675,44 @@
       family
     }));
 
+    const AVAILABLE_SIZES = ["30 ml", "60 ml", "100 ml"];
+    const DEFAULT_SIZE = "100 ml";
+
     let customPhotos = JSON.parse(localStorage.getItem(STORAGE_CUSTOM_PHOTOS) || "{}");
     let autoPhotoCache = JSON.parse(localStorage.getItem(STORAGE_AUTO_CACHE) || "{}");
     let searchConfig = JSON.parse(localStorage.getItem(STORAGE_SEARCH_CONFIG) || "{}");
-    let selectedIds = JSON.parse(localStorage.getItem(STORAGE_CART) || "[]");
+    let selectedItems = (() => {
+      try {
+        const raw = JSON.parse(localStorage.getItem(STORAGE_CART) || "[]");
+        if (!Array.isArray(raw)) return [];
+        return raw.map(entry => {
+          if (typeof entry === "number") return { id: entry, size: DEFAULT_SIZE, qty: 1 };
+          if (entry && typeof entry.id === "number") {
+            const size = AVAILABLE_SIZES.includes(entry.size) ? entry.size : DEFAULT_SIZE;
+            const qty = Math.max(1, Number(entry.qty) || 1);
+            return { id: entry.id, size, qty };
+          }
+          return null;
+        }).filter(Boolean);
+      } catch (_) {
+        return [];
+      }
+    })();
+    const cardSizeChoice = {};
+
+    function getCardSize(id) {
+      if (cardSizeChoice[id]) return cardSizeChoice[id];
+      const existing = selectedItems.find(it => it.id === id);
+      return existing ? existing.size : DEFAULT_SIZE;
+    }
+
+    function isSizeSelected(id, size) {
+      return selectedItems.some(it => it.id === id && it.size === size);
+    }
+
+    function saveCart() {
+      localStorage.setItem(STORAGE_CART, JSON.stringify(selectedItems));
+    }
 
     let activeGender = "ALL";
     let activeFamily = "ALL";
@@ -2351,7 +2505,8 @@
       }
 
       filtered.forEach(item => {
-        const isSelected = selectedIds.includes(item.id);
+        const chosenSize = getCardSize(item.id);
+        const isSelected = isSizeSelected(item.id, chosenSize);
         const resolved = getResolvedPhoto(item);
         const genderLabel = formatGenderLabel(item.gender);
         const notes = getPerfumeNotes(item);
@@ -2362,6 +2517,9 @@
               ${notes.base?.length ? `<div class="note-row"><span class="note-label">Fondo:</span>${notes.base.join(", ")}</div>` : ""}
             </div>`
           : "";
+        const sizePillsHtml = AVAILABLE_SIZES.map(sz =>
+          `<button class="size-pill ${sz === chosenSize ? "active" : ""}" type="button" onclick="selectCardSize(${item.id}, '${sz}')">${sz}</button>`
+        ).join("");
 
         const card = document.createElement("article");
         card.className = "perfume-card";
@@ -2381,13 +2539,18 @@
             <span class="card-family">${item.family}</span>
             ${notesHtml}
             <div class="card-actions">
-              <button class="btn-card-select ${isSelected ? "selected" : ""}" type="button" onclick="toggleSelect(${item.id})">
-                <i class="fa-solid ${isSelected ? "fa-check" : "fa-plus"}"></i>
-                ${isSelected ? "Seleccionado" : "Seleccionar"}
-              </button>
-              <button class="btn-card-wa" type="button" title="Consultar por WhatsApp" onclick="askSingleWhatsApp(${item.id})">
-                <i class="fa-brands fa-whatsapp"></i>
-              </button>
+              <div class="size-selector" id="size-selector-${item.id}">
+                ${sizePillsHtml}
+              </div>
+              <div class="card-actions-row">
+                <button id="select-btn-${item.id}" class="btn-card-select ${isSelected ? "selected" : ""}" type="button" onclick="toggleSelect(${item.id})">
+                  <i class="fa-solid ${isSelected ? "fa-check" : "fa-plus"}"></i>
+                  ${isSelected ? `En lista (${chosenSize})` : `Seleccionar`}
+                </button>
+                <button class="btn-card-wa" type="button" title="Consultar por WhatsApp" onclick="askSingleWhatsApp(${item.id})">
+                  <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
             </div>
           </div>
         `;
@@ -2411,7 +2574,8 @@
       const customEl = document.getElementById("customPhotosCount");
       if (loadedEl) loadedEl.textContent = catalog.filter(item => Boolean(getResolvedPhoto(item).url)).length;
       if (customEl) customEl.textContent = Object.keys(customPhotos).length;
-      document.getElementById("cartCountBadge").textContent = selectedIds.length;
+      const totalUnits = selectedItems.reduce((sum, it) => sum + (it.qty || 1), 0);
+      document.getElementById("cartCountBadge").textContent = totalUnits;
     }
 
     function rescanAutoPhotos() {
@@ -2490,21 +2654,82 @@
       renderCatalog();
     }
 
-    function toggleSelect(id) {
-      const idx = selectedIds.indexOf(id);
-      if (idx >= 0) {
-        selectedIds.splice(idx, 1);
-      } else {
-        selectedIds.push(id);
+    function selectCardSize(id, size) {
+      cardSizeChoice[id] = size;
+      const wrap = document.getElementById(`size-selector-${id}`);
+      if (wrap) {
+        wrap.querySelectorAll(".size-pill").forEach(btn => {
+          btn.classList.toggle("active", btn.textContent.trim() === size);
+        });
       }
-      localStorage.setItem(STORAGE_CART, JSON.stringify(selectedIds));
-      renderCatalog();
+      const btn = document.getElementById(`select-btn-${id}`);
+      if (btn) {
+        const selected = isSizeSelected(id, size);
+        btn.classList.toggle("selected", selected);
+        btn.innerHTML = `<i class="fa-solid ${selected ? "fa-check" : "fa-plus"}"></i> ${selected ? `En lista (${size})` : "Seleccionar"}`;
+      }
     }
 
-    function askSingleWhatsApp(id) {
+    function toggleSelect(id, forcedSize) {
+      const size = forcedSize || getCardSize(id);
+      const idx = selectedItems.findIndex(it => it.id === id && it.size === size);
+      if (idx >= 0) {
+        selectedItems.splice(idx, 1);
+      } else {
+        selectedItems.push({ id, size, qty: 1 });
+        showToast(`Agregado (${size}) a tu selección.`);
+      }
+      saveCart();
+      selectCardSize(id, size);
+      updateStats();
+    }
+
+    function changeCartItemSize(index, newSize) {
+      const entry = selectedItems[index];
+      if (!entry || entry.size === newSize) return;
+      const dupIdx = selectedItems.findIndex((it, i) => i !== index && it.id === entry.id && it.size === newSize);
+      if (dupIdx >= 0) {
+        selectedItems[dupIdx].qty += entry.qty;
+        selectedItems.splice(index, 1);
+      } else {
+        entry.size = newSize;
+      }
+      cardSizeChoice[entry.id] = newSize;
+      saveCart();
+      selectCardSize(entry.id, newSize);
+      updateStats();
+      openCartModal();
+    }
+
+    function updateCartItemQty(index, delta) {
+      const entry = selectedItems[index];
+      if (!entry) return;
+      entry.qty += delta;
+      if (entry.qty <= 0) {
+        const removedId = entry.id;
+        selectedItems.splice(index, 1);
+        selectCardSize(removedId, getCardSize(removedId));
+      }
+      saveCart();
+      updateStats();
+      openCartModal();
+    }
+
+    function removeCartItem(index) {
+      const entry = selectedItems[index];
+      if (!entry) return;
+      selectedItems.splice(index, 1);
+      saveCart();
+      selectCardSize(entry.id, getCardSize(entry.id));
+      updateStats();
+      openCartModal();
+    }
+
+    function askSingleWhatsApp(id, forcedSize) {
       const item = catalog.find(p => p.id === id);
       if (!item) return;
-      const msg = `Hola Shine Fragancias, me interesa consultar disponibilidad y precios de: *${item.name}* (${item.house} · ${formatGenderLabel(item.gender)} · ${item.family}).`;
+      const size = forcedSize || getCardSize(id);
+      const msg = `Hola Shine Fragancias, me interesa pedir/consultar disponibilidad y precio de: *${item.name}* (${item.house} · ${formatGenderLabel(item.gender)}) — Tamaño: *${size}*.`;
       window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
     }
 
@@ -2512,7 +2737,8 @@
       const item = catalog.find(p => p.id === id);
       if (!item) return;
       const resolved = getResolvedPhoto(item);
-      const isSelected = selectedIds.includes(item.id);
+      const chosenSize = getCardSize(item.id);
+      const isSelected = isSizeSelected(item.id, chosenSize);
       const notes = getPerfumeNotes(item);
 
       document.getElementById("detailHouse").textContent = item.house;
@@ -2539,19 +2765,26 @@
         notesWrap.style.display = "none";
       }
 
+      const sizeBox = document.getElementById("detailSizeSelector");
+      sizeBox.innerHTML = AVAILABLE_SIZES.map(sz =>
+        `<button class="size-pill ${sz === chosenSize ? "active" : ""}" type="button" onclick="selectCardSize(${item.id}, '${sz}'); openDetailModal(${item.id});">${sz}</button>`
+      ).join("");
+
       const wrap = document.getElementById("detailPhotoWrap");
       wrap.innerHTML = resolved.url
         ? `<img src="${resolved.url}" alt="${item.house} - ${item.name}" />`
         : `<div class="photo-status"><img src="assets/logo-shine-mark.png" alt="Shine" style="width:48px; height:48px; opacity:0.45;" /><span>Imagen próximamente</span></div>`;
 
       const selBtn = document.getElementById("detailSelectBtn");
-      selBtn.innerHTML = `<i class="fa-solid ${isSelected ? "fa-check" : "fa-plus"}"></i> ${isSelected ? "En mi selección" : "Agregar a selección"}`;
+      selBtn.innerHTML = `<i class="fa-solid ${isSelected ? "fa-check" : "fa-plus"}"></i> ${isSelected ? `En selección (${chosenSize})` : `Agregar (${chosenSize})`}`;
       selBtn.onclick = () => {
-        toggleSelect(item.id);
+        toggleSelect(item.id, chosenSize);
         openDetailModal(item.id);
       };
 
-      document.getElementById("detailWaBtn").onclick = () => askSingleWhatsApp(item.id);
+      const waBtn = document.getElementById("detailWaBtn");
+      waBtn.innerHTML = `<i class="fa-brands fa-whatsapp"></i> Pedir (${chosenSize})`;
+      waBtn.onclick = () => askSingleWhatsApp(item.id, chosenSize);
       document.getElementById("detailModal").classList.add("open");
     }
 
@@ -2637,20 +2870,34 @@
 
     function openCartModal() {
       const container = document.getElementById("selectedListContainer");
-      const items = selectedIds.map(id => catalog.find(p => p.id === id)).filter(Boolean);
+      const entries = selectedItems
+        .map((entry, idx) => ({ entry, idx, item: catalog.find(p => p.id === entry.id) }))
+        .filter(x => x.item);
 
-      if (items.length === 0) {
+      if (entries.length === 0) {
         container.innerHTML = `<p style="color:var(--text-muted); font-size:0.86rem; text-align:center; padding:18px 0;">Aún no has seleccionado fragancias en tu lista.</p>`;
       } else {
-        container.innerHTML = items.map(it => `
-          <div class="selected-item">
-            <div>
-              <strong>${it.name}</strong>
-              <div style="font-size:0.75rem; color:var(--text-muted);">${it.house} · ${it.family}</div>
+        container.innerHTML = entries.map(({ entry, idx, item }) => `
+          <div class="selected-item" style="flex-direction:column; align-items:stretch;">
+            <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:10px;">
+              <div>
+                <strong>${item.name}</strong>
+                <div style="font-size:0.75rem; color:var(--text-muted);">${item.house} · ${formatGenderLabel(item.gender)}</div>
+              </div>
+              <button class="remove-item-btn" type="button" onclick="removeCartItem(${idx})" title="Quitar">
+                <i class="fa-solid fa-trash"></i>
+              </button>
             </div>
-            <button class="remove-item-btn" type="button" onclick="toggleSelect(${it.id}); openCartModal();" title="Quitar">
-              <i class="fa-solid fa-trash"></i>
-            </button>
+            <div class="cart-item-controls">
+              <div class="cart-size-pills">
+                ${AVAILABLE_SIZES.map(sz => `<button class="size-pill ${sz === entry.size ? "active" : ""}" type="button" onclick="changeCartItemSize(${idx}, '${sz}')">${sz}</button>`).join("")}
+              </div>
+              <div class="qty-stepper">
+                <button class="qty-btn" type="button" onclick="updateCartItemQty(${idx}, -1)" title="Disminuir">−</button>
+                <span class="qty-val">${entry.qty}</span>
+                <button class="qty-btn" type="button" onclick="updateCartItemQty(${idx}, 1)" title="Aumentar">+</button>
+              </div>
+            </div>
           </div>
         `).join("");
       }
@@ -2658,10 +2905,15 @@
     }
 
     function buildSelectionMessage() {
-      const items = selectedIds.map(id => catalog.find(p => p.id === id)).filter(Boolean);
-      if (items.length === 0) return "";
-      const lines = items.map((it, idx) => `${idx + 1}. *${it.name}* (${it.house})`);
-      return `Hola Shine Fragancias, quiero cotizar estas fragancias:\n${lines.join("\n")}`;
+      const entries = selectedItems
+        .map(entry => ({ entry, item: catalog.find(p => p.id === entry.id) }))
+        .filter(x => x.item);
+      if (entries.length === 0) return "";
+      const lines = entries.map(({ entry, item }, idx) => {
+        const qtySuffix = entry.qty > 1 ? ` × ${entry.qty}` : "";
+        return `${idx + 1}. *${item.name}* (${item.house} · ${formatGenderLabel(item.gender)}) — *${entry.size}*${qtySuffix}`;
+      });
+      return `Hola Shine Fragancias, quiero cotizar/pedir estas fragancias:\n${lines.join("\n")}`;
     }
 
     function copySelectionText() {
